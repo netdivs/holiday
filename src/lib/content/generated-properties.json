@@ -1,0 +1,1118 @@
+{
+  "generatedAt": "2026-12-08T08:11:45.717Z",
+  "areas": [
+    {
+      "slug": "burj-khalifa-properties",
+      "name": "Burj Khalifa Properties",
+      "kind": "collection",
+      "properties": [
+        {
+          "slug": "burj-khalifa-residence-i",
+          "title": "Burj Khalifa Residence I",
+          "sourceFolder": "BURJ KHALIFA PROPERTIES/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoSAAwAPwForE6rJaQiMAgBYCAJZQDG9B4hdqPTf2ZRlzMgUAD4QieDQn76fdXxKCfa8d6aJHoCP1LAIJxkd0ujGyW1DEcE1qKrUjfY1g1ly6fOAAA=",
+              "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJQAh/4CpP96MaY0YOebrgAP7hSXa4eYYXK2VXJJ/1GXzsCld/RMZYAXQBoScpb8VUPYTV3+kESnYSGpzCQfVcERlTcQARzinh+2Ha9b3QBBwCFzAAAA==",
+              "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC7AB6yVfjxi7Rdzq614AD+yHGiZKaakDb0Eu8x+mTA6b6erDgMrg+g1soObVKY+cekFNnyZ1A73oA7eR069eeza39jOUuXuNGJIAA=",
+              "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC+SBnKwkIVdjlkn4AA++uDvOX0TMkpgkDWBc3dL4ipbwHP5AfFhsaiSRajQTJVD2luxmH/Rjl2Ooj7OMyNqnIxANj5/PrnopbAAAA=",
+              "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwAAS/Q2DozMsKFtfAAA/lJpDVwOOkqKWOtXHMhdLJS0xM+NmtShQihpVF+G/yq2L+shaH1/rUBvFwAAAA==",
+              "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 5"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoSAAwAPwForE6rJaQiMAgBYCAJZQDG9B4hdqPTf2ZRlzMgUAD4QieDQn76fdXxKCfa8d6aJHoCP1LAIJxkd0ujGyW1DEcE1qKrUjfY1g1ly6fOAAA=",
+            "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 1"
+          }
+        },
+        {
+          "slug": "burj-khalifa-residence-ii",
+          "title": "Burj Khalifa Residence II",
+          "sourceFolder": "BURJ KHALIFA PROPERTIES/PROPERTY 2",
+          "images": [
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBfnAxlt32hpb9p0APlNFCvCkChx9lD5PM6ZLtSeq9YiSrBk03EbQql5Z4Bkc73cA7+AbWS+RO9Z0qIEGYAA",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYgCw7BkiGUrfzUSghm+AAP3qYzt9t/PL094QUKWBsHZQ4g8vINZHEsOv1eXezOCbwQrC6DPfXDmAdeqRA082jndLs910OwdBKu/exauiD+BOaEEAAA==",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJQBWF4AA19lxppNO5dadCAAD+rXuwpITbfyrrHq9aasnO/X1ytye2m6DGliSbqganNUKUPFlR8Z1+jY4q9OEy+BDykJ+vskt1baAH8MwAAA==",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBdgBFYMKIjyPQjCsoAA/pj41FqM10J3plsI3JTwOE8I0Y/IiGr/qIQazfN0pJY4czvrzHt3dr72P2FVW+Ui8cAAAA==",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJQAALJErffTrGegAAziZKgd9Xu1q452RXLn+oCONfpvDX9yNLDEQz8ZZd89jkiLxHYsi6R2CS6mdOiIY/IZ+n4euh4WKGrDW3ZAzzAAA=",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCw7CLH5ZgHPCfrsd38AM49MMNyW0NSH/UXb64CPLw2I0/5DRLruxzE4OFNv6vjoAjaL946XOMMsgZNNvR3BlrMVzUICP1/nfxopCx5lG2KnC8JkAAA",
+              "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 6"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-ii/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBfnAxlt32hpb9p0APlNFCvCkChx9lD5PM6ZLtSeq9YiSrBk03EbQql5Z4Bkc73cA7+AbWS+RO9Z0qIEGYAA",
+            "alt": "Burj Khalifa Residence II, Burj Khalifa Properties, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/burj-khalifa-properties/burj-khalifa-residence-i/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoSAAwAPwForE6rJaQiMAgBYCAJZQDG9B4hdqPTf2ZRlzMgUAD4QieDQn76fdXxKCfa8d6aJHoCP1LAIJxkd0ujGyW1DEcE1qKrUjfY1g1ly6fOAAA=",
+        "alt": "Burj Khalifa Residence I, Burj Khalifa Properties, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "business-bay",
+      "name": "Business Bay",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "business-bay-residence",
+          "title": "Business Bay Residence",
+          "sourceFolder": "BUSINESS BAY/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCzgywBRjtNIni0bjR4AP6UQmMMcDFzpLgmyqMiOBlBdWdHBu2NPT2Dg8gQcVDaznzfTnmpkCDrupE2eYll2AeyzvSQQAAAAA==",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJQBYdgsBsKJi39RAA849BCyffd1nkfjeLeHtk9OmycQAv6t3W63dey1XG3Nv1P0KSzHtRP0t0BdaIdflIt3ff0ihpGUu8OWQ7EMthchJwDPdWZmliQAAA",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZQAATuQOIxW0fPGTAAD9TnMP7hd8xozj+UvbcCOnW6YubGbOUu9di+iAI1Ooc8w68+9UZmpB14dLCtqfDTABQ9nbpbSgMBUT5FpooAA=",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQAATvZKAReIClXguADJC3lXP5RWjq1FdOr/GgJ/mNcAFZYAo781msFnItN3qmzQY3Xev9b1lHCav9jn4/VGrQAAAA==",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYgCsABbLaMjnKcnHcDUAAPiwJQ3DTjXq6cYTc+Ni28S0mxzCrvA/Vh52UHoMvMcQu+uWI7F1vs4mjEK6lcybCenjNdgHWhmnHi0GURPMG63S2mXfYAAA",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZwAAI2qDFykj9gAA/d+xwHdZfIA4+B9c8cCdBnoW7TbQePaCAilu9WUjKJBHBv4pLeOkJA1vV9bAAAA=",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoSAAwAPwFqrE8rJaQiMAgBYCAJQBYdhAqRK6LMiuv6VkSAAP33T+Uyjx2Y4qkxJq2UxkPBxyQUjnFSYrh0kDc6Ley/5C4RWYhh1fnRSuPyPNQ0+SvsshHB9sYgPcbILtaIgAAA",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwCdAB0/yRKIvB65CC/anAAA/pEw9IzhW3+S8Sagz2ohfRxvMnZBaVHU6IJdMpVmcX5+ryZsUvrkcyRVqFOU03aNr/+76YAAAA==",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoSAAwAPwForE6rJiQiMAgBYCAJZQCw7BivRetFal0flQcAAP1zj/gnnNrpXrCQdzCNvQgn1hjbkxLbqzRcgcGSh9V0Di5TGBWijZD//h+8QmXHgd4v4ldkICB7S4cAAAA=",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCo9B57JARqLbygqGqDAAD9IspKBfSWM2v8ODJquiOwqJNRBDcVdqtPukSBCi/TltivYsO7h0UNsjOaWHJuLrDa4AAA",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/11.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDE2CMDN0+4uKqZqkAA/Y15RN7XqntO3/xSE280aCkJ2hqaXaljDCcc/qPMlDTu+PgHXHzW4h3Id1xAAA==",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 11"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/12.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoSAAwAPwForE6rJiQiMAgBYCAJYwCdABjrZhuL146LoyQA/Y/JPK84jJ7aanILakz9YtANL/FlQkl9wFDpdIKck+fsVi7F6934SKBQWtyJs6hI2jcAAA==",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 12"
+            },
+            {
+              "src": "/images/properties/business-bay/business-bay-residence/13.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCsAAxcG/YOAAD+ZVQBIKvdEJD4v7T4LczXMf4lUAYNQpDBvJGJb1umjb8rp3YekOYQXxNF/jkASrNFUavvCE6VsG1AAAA=",
+              "alt": "Business Bay Residence, Business Bay, Dubai — photograph 13"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/business-bay/business-bay-residence/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCzgywBRjtNIni0bjR4AP6UQmMMcDFzpLgmyqMiOBlBdWdHBu2NPT2Dg8gQcVDaznzfTnmpkCDrupE2eYll2AeyzvSQQAAAAA==",
+            "alt": "Business Bay Residence, Business Bay, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/business-bay/business-bay-residence/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCzgywBRjtNIni0bjR4AP6UQmMMcDFzpLgmyqMiOBlBdWdHBu2NPT2Dg8gQcVDaznzfTnmpkCDrupE2eYll2AeyzvSQQAAAAA==",
+        "alt": "Business Bay Residence, Business Bay, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "city-walk",
+      "name": "City Walk",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "city-walk-residence",
+          "title": "City Walk Residence",
+          "sourceFolder": "CITY WALK",
+          "images": [
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDE2BRxRqJhuAOXxQMAAPce1wsMkfL9ss3pH3ZdEp9AYYVfLW2UKvfPRzHU8LxzaDyzqkNC4zzhtH25HG159cGah1XYrgW9yJtTBlCRtigLvWAAAA==",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQAwCdASoSAAwAPwForE6rJiQiMAgBYCAJZQDKAAqbpOzfGyY0AP5T+Lekh9ISde4gpzLxrynNNf+VdzPBi5h+dIejG1ASebPxTDdu8KLyCc8E/3EjfkEbfpojoXrN8Tu7plTONcd6xWRIoAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJZwAAUGoPXVqgJrgAAP3Ranvr6ISlmzgCDyGh2oKpRs4KU4NGJJ0w8Vzas+hPmBbwiBK2fkz+GgWePwg+yU4ZsDgurthPqsCDZR82AAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoSAAwAPwFqrE8rJiQiMAgBYCAJZQCw7B+ClrxigiJbpfGmaAD4Wyil/4PGTetmo8t4u9mBgdD5VbEi8/H2R23LoYTvOeVsGQ087+9QBqYm8jtExZbFbg63VpdmF8GwamcxuuhMAAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoSAAwAPwFsrU8rJiQiMAgBYCAJZQC2yCFwTyOdgzBCzXgAAP5Zi+qEVDHjJTEhMf4lcQxWV1dUEZTMqKQDgyuvXgn5JsR7Ww3UuvS17s8iB3QfdgAAAA==",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwC7GuAAK8/Q8UnmUAD90XCUUs3xA5hY18AHq1/PdZl9+/xD+czGCZF4lFFN9yIFeEhBAAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYgC2yA48UqPYnMyAAPc1+XNaJCgA1Fn7TeqFYBDEEE3O7QIhMuDssEbJBTvDIoOChjwOFcHNKyTGfqcAAA==",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJQBadAqiQzH5xzqAhewAA/dIU4sWDxk4vA+Fz6Nz04J+qZJ0bemIaVyqE39fioqVJdXWgq74Pfx7gYObtu+kAwEvWzg/V6d2UrRHfXC2HtKCzAAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBOgBHrEFzFxiwZBXQGAAP6WuMyUs3UlkkXA2zc44Zf5h9T1k0lOVyXcWglc3RLAmqtDF2yShhcmhxQE5DT4nzutsTdl/R5q2M1t/tbR12K9eT86XKrJgAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwCuHAnGw7yKnSgAAJk6UKOSD+mkSSbS0x52lDH2p3qfJKzsyOrIcIoO06IB1KrX9GCrwg4DXDmwafuAAA==",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/city-walk/city-walk-residence/11.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQC7ABIlqY/E1cYAAPjVfztshjzyZS5fZXnpleehvQL1NRV9fqbJzToFr/vkloZy7aG/InewFf4d02TGTSa3Qi/KCX5+AAA=",
+              "alt": "City Walk Residence, City Walk, Dubai — photograph 11"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/city-walk/city-walk-residence/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDE2BRxRqJhuAOXxQMAAPce1wsMkfL9ss3pH3ZdEp9AYYVfLW2UKvfPRzHU8LxzaDyzqkNC4zzhtH25HG159cGah1XYrgW9yJtTBlCRtigLvWAAAA==",
+            "alt": "City Walk Residence, City Walk, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/city-walk/city-walk-residence/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDE2BRxRqJhuAOXxQMAAPce1wsMkfL9ss3pH3ZdEp9AYYVfLW2UKvfPRzHU8LxzaDyzqkNC4zzhtH25HG159cGah1XYrgW9yJtTBlCRtigLvWAAAA==",
+        "alt": "City Walk Residence, City Walk, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "creek-harbour",
+      "name": "Creek Harbour",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "seagate-residence",
+          "title": "Seagate Residence",
+          "sourceFolder": "CREEK HARBOUR/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBhQBDJQo6zfJzz+AAD+1JIFvJau4cK2vj2Ouou2tMSA4xdrs2Fub/uJJMXWxQMP2b7HX0cZSlzbPU8AAA==",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQCdABxNVzi/x+/KTwnUAADiDGCZDbD8ZHCi9JUha99EQi1V/yVa7uQo1fZHAKFpfXJ2KZpPce6zvUAAAA==",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQC2yBohIlbxIY4VtMAA31NotoXTmOF18PyqKWk90Ve+4owgmelgJQf1ikhuIMO4Dxq97bk1Peewr8sgSv3p2wyJ0FNu6pZ8AA==",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQBTAAcPd7F4Ni80Hz4AAPyEGUzVb2yfUeBGRdUSXosudQ7TzBnbGEaZnKWCwpalR0TZ8e/PrVwqgUCIhQZWDsDOV1fHgOUn9Jd1J0Pjw7UXAAA=",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZQDG9BnSnSMBkthh9ZTAAP3arm2yx9bFLMMVsvbfDWQRKQehE9G34LjmjIJVH99fRtWUiZjUdtIjGeEC+peN0r2WY2D0+AAAAA==",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwCdIMgCTp2C/QeF3MoAAPaPgshbUUhKvSHx6vCnYTHvxjNcCzfmJHohHHBsVyABKF0ycqn2wERSdXqdNeizaLlMY+0A3gAAAA==",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/creek-harbour/seagate-residence/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJQBOmUABBcT+xWWxKr5cBOAD6hI/0LYBvBPqjy2jvdIj10bwIbSlMtsKRMbINACWhFb3kLbaxAlNJMWua2nvTtd0b7a2QhKqKCkPkAAA=",
+              "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 7"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/creek-harbour/seagate-residence/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBhQBDJQo6zfJzz+AAD+1JIFvJau4cK2vj2Ouou2tMSA4xdrs2Fub/uJJMXWxQMP2b7HX0cZSlzbPU8AAA==",
+            "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 1"
+          }
+        },
+        {
+          "slug": "creek-harbour-residence-ii",
+          "title": "Creek Harbour Residence II",
+          "sourceFolder": "CREEK HARBOUR/PROPERTY 2",
+          "images": [
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-ii/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwDImBuZ0E6VLeM3gAD+sy5QapbMKjGS5VmRDsofVpgN945xCcUvGox89qy3w6XQwYAA",
+              "alt": "Creek Harbour Residence II, Creek Harbour, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-ii/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZwDMHB8mgpSnW/5ENYAA/etw71BciFvM1CJ8MKEuZy9jTfirCi5+aqsbRRdGigAAAA==",
+              "alt": "Creek Harbour Residence II, Creek Harbour, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-ii/03.webp",
+              "width": 1248,
+              "height": 832,
+              "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoSAAwAPwFqrU6rJiQiMAgBYCAJQBdgBCpaLaIOlvn43gAA/t6UCwQ687w0m4qN3YmaI0t+uKdvCE5qPU28+yMCqb+P81WsQAA=",
+              "alt": "Creek Harbour Residence II, Creek Harbour, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-ii/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZACsABtOba0o0XBsAAD2AsNft/6BAqgmuwNIfwN5b8qg06w+If9bLTZnwDFawnix/kANa2Y4zIeoEKj3uZLvGyCgMjmMKoAAAA==",
+              "alt": "Creek Harbour Residence II, Creek Harbour, Dubai — photograph 4"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/creek-harbour/creek-harbour-residence-ii/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwDImBuZ0E6VLeM3gAD+sy5QapbMKjGS5VmRDsofVpgN945xCcUvGox89qy3w6XQwYAA",
+            "alt": "Creek Harbour Residence II, Creek Harbour, Dubai — photograph 1"
+          }
+        },
+        {
+          "slug": "creek-harbour-residence-iii",
+          "title": "Creek Harbour Residence III",
+          "sourceFolder": "CREEK HARBOUR/PRPERTY 3",
+          "images": [
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC7AB9DQwYakVVjNYAA4k9+B7EcH/P20QopfeN9GWviOP6F8Pc7SvEBrb0cZBFqIM/yowfZFpqhqaaxLFsc6ela0w8fWAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQAAWpwIfL8PrxbV66w4AAD+saDTRgj/1+XKCTng5RuW/z+JEweYdT+TPzDru3hk6PGcHuqQMZH24CCbT+AA",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoSAAwAPwFqrU8rJaQiMAgBYCAJZwDG9CKVaRw7wRsBsgTgsAAA/tckDszCzsLRAfKaEhR3OoejE5flE8i3bt1ht9sVm1WQIoUtcpqa7bwdvuY/DqpmPwXLPCwAAA==",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoSAAwAPwForE6rJaQiMAgBYCAJZQC7Ef/gPoHXyevyA2gG2AAA/lMaTY1MMRUl7lZlvRNTvF282drPvbk1BRL7Yx8WILAtD65i2y9ixob6JdjkSlks6wIHEJslmkaAAAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoSAAwAPwFqrU6rJiQiMAgBYCAJZQDE2CICUq/1SYOczJAAAP6ZuLfcXsK1rbRYa2I1bNBxXFpti9o/xN80TERfSg9i0tJttP6Lg2k6DgBZbj5OAAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQAANTxTmjUGQAAA+O5lNp8WZlFos+p/UXYet9QD+bD9Batf3C3pWePWnmnJO6iEJdFpuCxJXh8XgYQAnNoAAAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwDA3BktFIXk677Ok9egAP7FV6X16tFNDq3lRXbFWeefc5h7/iD4W7qKp49sojsy/UqMatwf6kgYwAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJQBOgAxwESWTAZ6gA4nyqexCIqgjstlfSpilkZgnq71u/PAOomA8vNga+7FwEAOG7WZTLLvOgHClIYK1jiaTH+DcMAAAA",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYgCdACFwgKi4pB8QnoAA/sVGdXzPbYdsXACUkysTj5E0QRnzxcoJpqXhDHbejtoX8P3GsultgAAA",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJQBYdg+e+W7sQ67HcViAA/tS0vD8KhJVKPHFgKDtGdQZIFfWfHtEWeEBysMNUShThLhTlJPvmmS51MAA=",
+              "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 10"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/creek-harbour/creek-harbour-residence-iii/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC7AB9DQwYakVVjNYAA4k9+B7EcH/P20QopfeN9GWviOP6F8Pc7SvEBrb0cZBFqIM/yowfZFpqhqaaxLFsc6ela0w8fWAA=",
+            "alt": "Creek Harbour Residence III, Creek Harbour, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/creek-harbour/seagate-residence/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJQBhQBDJQo6zfJzz+AAD+1JIFvJau4cK2vj2Ouou2tMSA4xdrs2Fub/uJJMXWxQMP2b7HX0cZSlzbPU8AAA==",
+        "alt": "Seagate Residence, Creek Harbour, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "downtown-dubai",
+      "name": "Downtown Dubai",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "downtown-dubai-residence",
+          "title": "Downtown Dubai Residence",
+          "sourceFolder": "DOWNTOWN DUBAI/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwDE2BknDZ+j9T8IIBYQAAD+K94WT57cIDbdLxqGIaTAwKACdfIUtpe7HpWAidh5qCRxf6VPDPVdXWPvueAA",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoSAAwAPwForE6rJiQiMAgBYCAJZwAAQe/ooVidpEhAAPavgdhpihxHnz9kSVBn7CN94BlycaWn2Xcfv9SlZKg+fHmbmbs5FJN359PCvtpvsxK2MKgAAA==",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQCw7BjpytUH803UsAAA3zF3hIywuH2rnxC1M6BDe0Lvl3OcZy0IUF0oPGnldI3rKbymAAA=",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDE2Bb6oZdyKAAAymxKcUr3Fko7COkCn6BcsaOveQ7HQ5ICT8sf+VuqBiVe+7AAAA==",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQC2yBAaTWKWduAAAPpiJxkEsQXRSY8S5gAXCI7uilQ8y3Xx8S1qg7Unh1vNo4wzF1oAWXpyT4AA",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQCw7B4Bsg8MMdwjk79AAMwESpy5wNuGXGw9aR3CGQyWDB1zaxxfs2lYXrslUfoxf6NVtLy/oAm6trcNGXD3ZtCZME/IENXAAA==",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoSAAwAPwFqrU8rJiQiMAgBYCAJQBOgBH/9fhCVyieDpJk72AD+h8cpfjuIUJL5L2Nz132Wa4W7MnmZfVozvjAj7w1fhBHalQxLJr9kLssRl0q/700n4EgU8wNmNMu9FZit0AAA",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQCo9AqWzfrSuAAA9qu9waCBv6j9o4Uw35XDuF0EcIV8hR2bWOHjftsAze8vtuzeXIng104vnZQjR9eUGyU/B8SQAA==",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/downtown-dubai/downtown-dubai-residence/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwCdAB2Cv8SCAAD8eG5OlJq9YpOK7y1bitbI3uduTzmFHH5mvpdw3eMiHPL6shuCPg0UHKAAAA==",
+              "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 9"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/downtown-dubai/downtown-dubai-residence/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwDE2BknDZ+j9T8IIBYQAAD+K94WT57cIDbdLxqGIaTAwKACdfIUtpe7HpWAidh5qCRxf6VPDPVdXWPvueAA",
+            "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/downtown-dubai/downtown-dubai-residence/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZwDE2BknDZ+j9T8IIBYQAAD+K94WT57cIDbdLxqGIaTAwKACdfIUtpe7HpWAidh5qCRxf6VPDPVdXWPvueAA",
+        "alt": "Downtown Dubai Residence, Downtown Dubai, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "jumeirah",
+      "name": "Jumeirah",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "la-voile-405",
+          "title": "La Voile 405",
+          "sourceFolder": "JUMERIAH/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/01.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJYwCdABk8B6v9q0IU3CAAzhZ7pYh+0QhjmeJI5BIDyK1OJMVVxs/0QmVhRhpG3zbqmi/njSvjGNsgRy4AAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/02.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJYwCdAAprB9AZjgAA4SZ8ofbVomFtZYvqMOIkOdvIDbzswMjYxprS0f+0S9rMh5ZU3mczgI9Qd+8AAAA=",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/03.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwCdGuAAUvRWWWbiSADvglNdN+24yzR8x6/GuVB8TpSgOFBxpYLei97BJgl4t0z4rKXSx8H47G5WhEYqjECWw+AAAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/04.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQBACdASoSAAwAPwForE6rJaQiMAgBYCAJYwCnFCBq8e1z+CCOtQXgAAD3SJl5pdEr+auUxeG/TQ4kuq4kRqEJqS49ZQSaCBa2P4QA",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/05.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAwCdASoSAAwAPwForE6rJiQiMAgBYCAJZwCsABe+oYZYmmYgAMkU3oH8oPKJKCD2Fljh6fKkM9b9SCaJQvbYrgNq/tXPeM5GOTUvungevaaqQyMIvNwAAAA=",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/06.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwC06CPLchWLfhEruAD8zk63xQx+pGTzRTKp1OvVtN7pBgluTFpab3tVXd1jugnCKAAA",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/07.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwC7ABedjdeNzfSIAP3iCgDXXiCrp3jFKay0kKDf9P9WIIckjBGxzNBACzV3e/zCwNTbIAA=",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/08.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYwDG9A097LrZnQAA/rgQS+jBlA+FWlM6pho090xQILvvqAYihMW8UAm/Au/14dcNjJsvL1nCLhdO5gIASMwAAAA=",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/09.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZQAATv3/RulM+XMoAADNyAX/UaayzetbYPeDQ+oAu8qidfdUnlA5TXGKFd5DYPUPow4M3mf0XnfR4bu/90ZAAAA=",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/10.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJZQDE2BaHtROh7unDgAD+xtJUbQyfI+eaZj51CxR7FsmAo6P5MICPUXaoCH56JrtCbHOcKAAAAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/11.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZACdACGQ7++AhyqjMgAA+XSlPoPZ84x8K9rru1EkozwTlwIJHkrcur3KEYB9VysmH/yEvule0IBBfw2L6DInffTlHtA9ia+A7mpIu3piqam2GDOdka7bOdUIAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 11"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/12.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJbAC+SBVCMFdRYvrqESxoAPjA8uFZ4a2bUdsvqPG2BIMd394mIZtRz3o2VukwTaoIZd8+m6gbqwTghqZY8DPWH2DBE3G4v+GszK99OmzY4VM20KmZxRSJ7eAAAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 12"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/13.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBOiP/wFfZOYsvB+uwsgAPvcjuNJ45W77vpQI+4Ml9D4jJLmi8aP7NMRHRAdjxhq46+vH9d2XL4BqAeSe2o89w1H6frCFExsx3eP9u8gBoQzrkIDw6AA",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 13"
+            },
+            {
+              "src": "/images/properties/jumeirah/la-voile-405/14.webp",
+              "width": 1600,
+              "height": 1069,
+              "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAwCdASoSAAwAPwForE6rJiQiMAgBYCAJYwAAPgmDV8KNN/UKwAD+zRqhIoIMd4kjPPX4KwC+LwIXAhqHRHXGNCxymRsxs7MtHlmhkfJ7WawYvSoQYZJy/vnmtcBpiBiGyB1+35GgAA==",
+              "alt": "La Voile 405, Jumeirah, Dubai — photograph 14"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/jumeirah/la-voile-405/01.webp",
+            "width": 1600,
+            "height": 1069,
+            "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJYwCdABk8B6v9q0IU3CAAzhZ7pYh+0QhjmeJI5BIDyK1OJMVVxs/0QmVhRhpG3zbqmi/njSvjGNsgRy4AAA==",
+            "alt": "La Voile 405, Jumeirah, Dubai — photograph 1"
+          }
+        },
+        {
+          "slug": "jumeirah-residence-ii",
+          "title": "Jumeirah Residence II",
+          "sourceFolder": "JUMERIAH/PROPERTY 2",
+          "images": [
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYwC06Bk9YxKNdUczQAD+yE2z92mR/CNuEUgBiBl/4JmxlL1td9WIARUqecENF0/QHI/MfoAAAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQDCgB4E2zDJKLVwwIAA/mhBaxbjDw0fdGgPK3LgXjULske1J0gxMOlBG+r67LAM6YVjPpbRTPjTX02FkV1nBCCQAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJYgCw7BlwQLvjEuNwAP4nZDNrVlj4rDHgDvP+PXwScFf0Mmj7hxPhYyt+/JD+abWmGojH2lFtGm/QBknglFXMiETIJBks3iYhKWdZOJNkAAAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJZQAAXikv4w+rx5agAP5ivCAyRfM42dyZlm6rDqz038JDOqJwM+WJids+7baF9HLOj9zR2i/Y7KEpvA5Oq1XuXhmAAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJQBadA9EnzoKNp/E+RfAA/siV/SYr57SRrPo338qrrkXDqNWs2xefGhhN/gLPRiNSDZPZ/8HznBj7SQydZl4bhs8an47tfYAAAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJbACo9Bxb2frSNqHbAAD82MuSZuDfg1VJOgKllMZlS8TjT4nVlJmD2BpqD8y8r07pn66agGeEF1Dgqz7bDgJqKC6ATH0MRqlR+HCFIWKRTyM/Oydc09rbAEaFykAAAAA=",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoSAAwAPwFqrE8rJaQiMAgBYCAJQBOgAw0YPvhkxg2YAPgh7L465D5FpHsP+GCOriCsB+5A55am/E9JfkSQQAGezayLz2kTwNWOZYjuqskNLspSG9j1iFaiSGtpZ1j9+v2AAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBOmUAA5TaxN1+C08cAA+OMYdL6+kDJVFGM1jd7Mua6LA2vFr4vZL81enfllByZSfpDl3p2X3tUBHOeqo9xUIzycJB2BOb4fFYWXxqdfIbbWI5q6AAAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQB//QG8Xd6sxqPzj9tAAP7ZbSCw+tZm75o9Hdi4R6iU+JKoU8pSc/Q9EG0U6JOyGft9IRKgwMPxxIOxYSXKjwYopAAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwBACdASoSAAwAPwForE6rJaQiMAgBYCAJQBOgBH06jMY8Z6QGrA5ueQAA/d5aPc8u//vKU10LHHs/6TSkXv6StaMNjZWsjRhXGZLeU41vvCk7PK2okZoR9GzF2uAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/11.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAABQBACdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQC7ACB0e5PsBchPyOPKqbgAAP32aquC7P2/b1ifVStN9ivA+hFrAwY4COD/d73rXkih/4AAAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 11"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/12.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJQBdgBPiscSwG11vWJToAAP61Fi0Hg7UKjOVNEORJXgf8fsJJeSnh5km+gIr6wtDvv4gqOgCCwjnX4ZAHo1bNr6va8AAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 12"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/13.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQDE2BX/OjOquZ9Fp0AA/hYG+3TY7VPMxPx3ggB1IjAK+frK1/aedLD8Kp9Eo11/sAmSsMyhJlTE5E5omZigAAA=",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 13"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/14.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJYwC7AB03HTRZ+pWCNAkgAOJCe0OIgEgF4lFtz13igydG9/attTBWgIvb26bnMztfy9QKCCFqogAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 14"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/15.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC/OCPP9S7DP+x/E/gAANzOWkpZK+T8iOYG/HM9Y0kINjVZMsQn81uQoD8Y+xcvqlUYPFMwD05UHfsUBwAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 15"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/16.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoSAAwAPwForE6rJiQiMAgBYCAJZQC7ACBRRyhznWZsttWAAOHL3Jv74ZpyFTMq/tc7RiR/EkGFVFVG5iDGcf74Su5Z9p9KbpgAXxpqP9BFwX02c4dljGbVZcCaVAGHOYAAAA==",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 16"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/17.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoSAAwAPwFqrU8rJaQiMAgBYCAJZQDE6f/gPI8Sc7mAEUb+Zj2gAAD1jseMBSAWATn5visLn1CiUVAfReLNlcu6LIy1a+yAHHG2Y9gXDnHfrsB6sydN+3DhKBspXwAA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 17"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/18.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJZQCzgBZguVvxxXHnXpdQAMrxjbwQ1ACtE7nZXJQE3yrBa9N4X4WrscXNshN4S03D9qpjCdQCsRIixK7F3KrdreIF6EjmySwyeKQAAAA=",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 18"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-ii/19.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoSAAwAPwFqrU8rJaQiMAgBYCAJZQDA/HGJ/gOnsk8GlvIi8gD+1RUu/eDZmZF3vrmElsiIXaZhsWhQUCRlYfPNsJQgHrDcQSfKwY6FN9F10aUTLTWQIG61U5uu4oVQ+CH6ywyauBGjChoiCmPnC3AA",
+              "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 19"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/jumeirah/jumeirah-residence-ii/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYwC06Bk9YxKNdUczQAD+yE2z92mR/CNuEUgBiBl/4JmxlL1td9WIARUqecENF0/QHI/MfoAAAA==",
+            "alt": "Jumeirah Residence II, Jumeirah, Dubai — photograph 1"
+          }
+        },
+        {
+          "slug": "jumeirah-residence-iii",
+          "title": "Jumeirah Residence III",
+          "sourceFolder": "JUMERIAH/PROPERTY 3",
+          "images": [
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYgCo9Bd52BbpNzKUoAD316rEPAoZUVyM1jADFBT8IcNEQjoqxUPxtPEj31Z7xExkBnJwAN4mfA040JA5PD0K8v7dwAAA",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoSAAwAPwForE6rJaQiMAgBYCAJYwC/OBa462ANDql38sfhMAD9H5fPmhtvs72w3RqsD05oA+aKaqONRtJSUJboGrbrI+xcNXrbu/AA",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJZQDE2CLv8mc9oLUpGADzhwIUGGgETSWSjmN3uiOJ3NZ0wKgi4uuCn00SgE9iS2IDP84L1G7g6xvtgnTVdWEAAAA=",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJYwCsABZGBjeLg/eAAP6W0wWzBREvGZeMM0FocGuuUF5Bhv+TsTuXNN9y3uExC0Nf4DTy1u++oq5pzucmG2KpSmpKgAAA",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoSAAwAPwFqrU6rJiQiMAgBYCAJZQDE2CG59ET2Bs39ZVIA9oFVDGADQrN5XjAcci+gQbhKSGGvuO08Z3kKh7P+pTPbnALP4YzN15QBOQS+Ff4A",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJYwC06BhfYvBkUN5gYoAA/NPCMjJabv11XDBj++Tib9abn1PBxmT6uoECKgJrgZ+LoRvoogQNaueQhAAAAA==",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoSAAwAPwForE6rJaQiMAgBYCAJYgC+SCK130bOM8ycfwmQXgAA/ic4gM1D0ZK3qKrimuae+rMIKe62l+HKyX3WiInSVQ1FGCD8jakaGslsAA==",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/08.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJQBWAA0Rd4Y1EatzCAAD+tdvoBm8+pF4ddxID+3xK1+c/wF37mmYzkt9rrTheAcFllnuMZ5byXZ3D+sg5mM9XlzsofUxrJraUMAAA",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoSAAwAPwFqrE8rJaQiMAgBYCAJZACdABof4XJrHQt6yqkAAP5TAjG7TMntJRFLPc+KPcWGRUMkn6Pvr+11aVJtBJ2Jp+5RAta/7caI+FafVjuT1U5dsvz8Kpz/YyT8UWaKZjaAAAA=",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJQBOgA1wT3JZVa6IWAAD+pVsshXUIPq/JkPMFHzbm6e5dhHRhElFp6tvcEXQTnhHX0/3UaKPzTvRjsA9oWEHaXfLUcXCPwaeN39tzs1NRV88JIAA=",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/jumeirah/jumeirah-residence-iii/11.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoSAAwAPwFsrU8rJiQiMAgBYCAJZQDI0/7AwNAr0q5te5yC6sAA/tNNJria6P6v/SvQ3Q0VrTNwStWiKV0dSRwEfjspOQPqX82+7pL95akxyrKklKQWUlBJ5UmUQ++QEoj1AAAA",
+              "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 11"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/jumeirah/jumeirah-residence-iii/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYgCo9Bd52BbpNzKUoAD316rEPAoZUVyM1jADFBT8IcNEQjoqxUPxtPEj31Z7xExkBnJwAN4mfA040JA5PD0K8v7dwAAA",
+            "alt": "Jumeirah Residence III, Jumeirah, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/jumeirah/la-voile-405/01.webp",
+        "width": 1600,
+        "height": 1069,
+        "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJYwCdABk8B6v9q0IU3CAAzhZ7pYh+0QhjmeJI5BIDyK1OJMVVxs/0QmVhRhpG3zbqmi/njSvjGNsgRy4AAA==",
+        "alt": "La Voile 405, Jumeirah, Dubai — photograph 1"
+      }
+    },
+    {
+      "slug": "marina",
+      "name": "Marina",
+      "kind": "community",
+      "properties": [
+        {
+          "slug": "marina-residence",
+          "title": "Marina Residence",
+          "sourceFolder": "MARINA/PROPERTY 1",
+          "images": [
+            {
+              "src": "/images/properties/marina/marina-residence/01.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBOgAGK/hAtgAMnHNlACo+lSD++4hCsQCByO5PxnouI+xVXVG7xgkFlK6/m+E7VN7AAA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 1"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/02.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoSAAwAPwFqrU6rJiQiMAgBYCAJZwDCgBkbJ2UrcNgb2HAAAP33LFhva77XR8XTIH4wuT5u/uWqhMtIKYH/+aAA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 2"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/03.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoSAAwAPwFqrE8rJiQiMAgBYCAJZQC7AB094+e+nmiOXpgA/hN7sBhZA7HYPa6j6ETWPhiAyjP6lM1d/7+ydU2kbqbyo0bHWxC64dLbVc/ZHUAA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 3"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/04.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJQAAGFIyAIQLqQ3YAAPk+xoeA0/zPuNLXLFqLz0aDiXJnxd4MfIIIqfLXNYC+umF391/Vj1zMcyRiFPX7BhoAAAA=",
+              "alt": "Marina Residence, Marina, Dubai — photograph 4"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/05.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJZQAAWSDddm6LPNgAAP7HTygf7tGmxKl2gE761kJsoIGleDURHH1Y6P9+MGODhW65OnNSelhXyI3mUhx9WAAA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 5"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/06.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYgCAAAYVGedpxhwAAP3SoPC4BqfG324reeRCSU7se3v2pA+aQufcMNrGt5IV7W2HS5LFCi+FOWkAAAA=",
+              "alt": "Marina Residence, Marina, Dubai — photograph 6"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/07.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAABwAwCdASoSAAwAPwFqrE8rJaQiMAgBYCAJYwDKAAmzEzAqmoAA+Rofg+VOimsavqQbtuqc4tNnhbv0qiXi4HiZfxKk7wLNvAGkIJB/ntAuCBIF4AA=",
+              "alt": "Marina Residence, Marina, Dubai — photograph 7"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/08.webp",
+              "width": 1600,
+              "height": 1066,
+              "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYwCw7Asm7wotUAAAzgiQlNdax+uAvvPM03SEz0gl/lpsKqIhEkmJE9CNz2dOueTAAA==",
+              "alt": "Marina Residence, Marina, Dubai — photograph 8"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/09.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoSAAwAPwForE6rJaQiMAgBYCAJYwC7AB0i9eK8+LQycgD8U6B4IyH7bGTEHSNNxQFtfutWRKfcZH2cbDWT0BXwsnx4gaYXkEAAAA==",
+              "alt": "Marina Residence, Marina, Dubai — photograph 9"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/10.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoSAAwAPwFqrU8rJiQiMAgBYCAJZgCdACHS1v8QdoJmTgk6AAD+Wy9REWT6ImLdu1E0ypBkityJFi22+rlnRrAfhF1yk6pOUHkkCTzltF5HnWLLGX1oAE4A",
+              "alt": "Marina Residence, Marina, Dubai — photograph 10"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/11.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoSAAwAPwFqrE6rJiQiMAgBYCAJZQAAYZ1y8Dj+RHS/1QIA/meCd77mkbG8pauOKbGsiSLVPUx76ee7XkVuHzPXRl2tQjF7uNheSpzXAqBIPYAA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 11"
+            },
+            {
+              "src": "/images/properties/marina/marina-residence/12.webp",
+              "width": 1600,
+              "height": 1067,
+              "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoSAAwAPwFqrU8rJiQiMAgBYCAJZQCzgBB9glmUOdcjAAD+cujfqcY8g53tmG8ARL9jUnQM7eDNCoMJI5xl4/fUhQ2mk0JUqZacT4rTOCa6wrwA",
+              "alt": "Marina Residence, Marina, Dubai — photograph 12"
+            }
+          ],
+          "cover": {
+            "src": "/images/properties/marina/marina-residence/01.webp",
+            "width": 1600,
+            "height": 1067,
+            "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBOgAGK/hAtgAMnHNlACo+lSD++4hCsQCByO5PxnouI+xVXVG7xgkFlK6/m+E7VN7AAA",
+            "alt": "Marina Residence, Marina, Dubai — photograph 1"
+          }
+        }
+      ],
+      "cover": {
+        "src": "/images/properties/marina/marina-residence/01.webp",
+        "width": 1600,
+        "height": 1067,
+        "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAwCdASoSAAwAPwFqrU8rJaQiMAgBYCAJQBOgAGK/hAtgAMnHNlACo+lSD++4hCsQCByO5PxnouI+xVXVG7xgkFlK6/m+E7VN7AAA",
+        "alt": "Marina Residence, Marina, Dubai — photograph 1"
+      }
+    }
+  ]
+}
