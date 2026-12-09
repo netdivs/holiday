@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, Check, ExternalLink } from "lucide-react";
 import { savePropertyAction } from "@/lib/actions/admin";
+import { readCms } from "@/lib/cms/overrides";
 import { getAmenities, getPropertyBySlug } from "@/lib/content/queries";
 
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export default async function AdminPropertyPage({
   const property = getPropertyBySlug(slug);
   if (!property) notFound();
   const amenities = getAmenities();
+  const override = readCms().properties?.[slug];
 
   return (
     <div>
@@ -105,6 +107,27 @@ export default async function AdminPropertyPage({
                 className="size-4 accent-[#9d7d4a]"
               />
               <span className="text-sm text-navy/70">Feature on the homepage</span>
+            </label>
+            <label className="block sm:col-span-2">
+              <span className={labelClass}>Cover photograph</span>
+              <select
+                name="coverSrc"
+                defaultValue={override?.coverSrc ?? property.cover.src}
+                className={inputClass}
+              >
+                {property.images.map((image) => {
+                  const filename = image.src.split("/").pop() ?? image.src;
+                  return (
+                    <option key={image.src} value={image.src}>
+                      {filename} — {image.alt}
+                    </option>
+                  );
+                })}
+              </select>
+              <span className="mt-1.5 block text-[0.68rem] leading-relaxed text-navy/45">
+                Used on cards, the homepage and social previews. Gallery order follows the source
+                folder.
+              </span>
             </label>
           </div>
         </section>
@@ -212,6 +235,36 @@ export default async function AdminPropertyPage({
                 name="description"
                 defaultValue={property.description}
                 className={`${areaClass} min-h-56`}
+              />
+            </label>
+          </div>
+        </section>
+
+        <section className="border border-navy/10 bg-ivory p-5 md:p-6">
+          <h2 className="font-serif text-xl text-navy">Search appearance</h2>
+          <p className="mt-1.5 text-xs text-navy/50">
+            These values are used for the page title, meta description and social preview. Leave
+            blank to use the generated defaults.
+          </p>
+          <div className="mt-5 space-y-4">
+            <label className="block">
+              <span className={labelClass}>SEO title</span>
+              <input
+                name="seoTitle"
+                defaultValue={override?.seoTitle ?? ""}
+                placeholder={property.seoTitle}
+                maxLength={120}
+                className={inputClass}
+              />
+            </label>
+            <label className="block">
+              <span className={labelClass}>Meta description</span>
+              <textarea
+                name="seoDescription"
+                defaultValue={override?.seoDescription ?? ""}
+                placeholder={property.seoDescription}
+                maxLength={320}
+                className={areaClass}
               />
             </label>
           </div>

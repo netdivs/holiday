@@ -10,7 +10,11 @@ function mergedProperties(): Property[] {
   return seedProperties.map((property) => {
     const override = overrides[property.slug];
     if (!override) return property;
-    return { ...property, ...override };
+    const { coverSrc, ...fields } = override;
+    const cover = coverSrc
+      ? property.images.find((image) => image.src === coverSrc) ?? property.cover
+      : property.cover;
+    return { ...property, ...fields, cover };
   });
 }
 

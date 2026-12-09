@@ -29,7 +29,7 @@ export function Breadcrumbs({
               <Link
                 href={item.href}
                 className={cn(
-                  "transition-colors",
+                  "inline-flex min-h-8 items-center py-1 transition-colors",
                   tone === "light" ? "hover:text-gold" : "hover:text-gold-deep",
                 )}
               >
@@ -82,7 +82,7 @@ export function PageIntro({
           {breadcrumbs ? <Breadcrumbs items={breadcrumbs} tone="light" /> : null}
           <div className="mt-8 max-w-3xl">
             <p className="eyebrow eyebrow-light">{eyebrow}</p>
-            <h1 className="mt-4 font-serif text-[2.5rem] leading-[1.02] tracking-[-0.025em] text-balance md:text-[4.0625rem] md:leading-[1]">
+            <h1 className="type-display mt-4 max-w-4xl font-serif text-balance">
               {title}
             </h1>
             {description ? (
@@ -104,7 +104,7 @@ export function PageIntro({
         <div className="mt-9 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-end lg:gap-20">
           <div>
             <p className="eyebrow">{eyebrow}</p>
-            <h1 className="mt-5 font-serif text-[2.5rem] leading-[1.02] tracking-[-0.025em] text-balance md:text-[4.0625rem] md:leading-[1]">
+            <h1 className="type-display mt-5 max-w-4xl font-serif text-balance">
               {title}
             </h1>
           </div>

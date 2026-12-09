@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { JsonLd } from "@/components/seo/json-ld";
 import { Container } from "@/components/site/container";
 import { FaqAccordion } from "@/components/site/faq-accordion";
 import { PageIntro } from "@/components/site/page-intro";
@@ -17,8 +18,22 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   const faqItems = getFaqItems();
 
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
   return (
     <>
+      <JsonLd data={structuredData} />
       <PageIntro
         eyebrow="Good to know"
         title="Questions, answered."
@@ -57,7 +72,7 @@ export default function FaqPage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div>
               <p className="eyebrow">Still deciding?</p>
-              <h2 className="mt-3 max-w-xl font-serif text-3xl leading-[1.04] tracking-[-0.02em] text-navy md:text-4xl">
+              <h2 className="mt-3 max-w-xl type-h3 font-serif text-navy">
                 Tell us what you need. We will tell you if we can help.
               </h2>
             </div>

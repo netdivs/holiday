@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { ActiveFilters } from "@/components/site/active-filters";
 import { Container } from "@/components/site/container";
 import { PageIntro } from "@/components/site/page-intro";
 import { Pagination } from "@/components/site/pagination";
 import { PropertyCard } from "@/components/site/property-card";
 import { PropertyFilters } from "@/components/site/property-filters";
 import { Reveal } from "@/components/site/reveal";
-import { searchProperties } from "@/lib/content/queries";
+import { searchProperties, getAreas } from "@/lib/content/queries";
 
 export const metadata: Metadata = {
   title: "Residences",
@@ -44,6 +45,7 @@ async function PropertiesResults({ searchParams }: { searchParams: SearchParams 
   return (
     <Container className="py-10 md:py-14">
       <PropertyFilters params={params} />
+      <ActiveFilters params={params} />
 
       <div className="mt-8 flex flex-col gap-2 border-b border-navy/10 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <p className="font-serif text-2xl text-navy">
@@ -96,12 +98,14 @@ async function PropertiesResults({ searchParams }: { searchParams: SearchParams 
 }
 
 export default function PropertiesPage({ searchParams }: { searchParams: SearchParams }) {
+  const areaCount = getAreas().length;
+
   return (
     <>
       <PageIntro
         eyebrow="The collection"
         title="The residences."
-        description="A considered collection of holiday homes across seven Dubai addresses. Filter by area or type, or speak with us for a personal recommendation."
+        description={`A considered collection of holiday homes across ${areaCount} Dubai addresses. Filter by area or type, or speak with us for a personal recommendation.`}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Residences" }]}
       />
       <Suspense fallback={<ResultsSkeleton />}>

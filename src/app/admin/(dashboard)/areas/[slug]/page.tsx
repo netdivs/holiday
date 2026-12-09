@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Check, ExternalLink } from "lucide-react";
 import { saveAreaAction } from "@/lib/actions/admin";
+import { readCms } from "@/lib/cms/overrides";
 import { getAreaBySlug } from "@/lib/content/queries";
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ export default async function AdminAreaPage({
   const { saved } = await searchParams;
   const area = getAreaBySlug(slug);
   if (!area) notFound();
+  const override = readCms().areas?.[slug];
 
   return (
     <div>
@@ -93,6 +95,37 @@ export default async function AdminAreaPage({
           />
           <span className="text-sm text-navy/70">Show in featured areas and navigation</span>
         </label>
+
+        <div className="mt-6 border-t border-navy/10 pt-5">
+          <h2 className="font-serif text-xl text-navy">Search appearance</h2>
+          <p className="mt-1.5 text-xs text-navy/50">
+            Leave blank to use the generated defaults.
+          </p>
+          <label className="mt-4 block">
+            <span className="text-[0.56rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
+              SEO title
+            </span>
+            <input
+              name="seoTitle"
+              defaultValue={override?.seoTitle ?? ""}
+              placeholder={area.seoTitle}
+              maxLength={120}
+              className="mt-1.5 h-11 w-full border border-navy/15 bg-white px-3 text-sm text-navy outline-none transition-colors focus:border-gold-deep"
+            />
+          </label>
+          <label className="mt-4 block">
+            <span className="text-[0.56rem] font-semibold uppercase tracking-[0.16em] text-navy/55">
+              Meta description
+            </span>
+            <textarea
+              name="seoDescription"
+              defaultValue={override?.seoDescription ?? ""}
+              placeholder={area.seoDescription}
+              maxLength={320}
+              className="mt-1.5 min-h-24 w-full resize-y border border-navy/15 bg-white px-3 py-2.5 text-sm leading-relaxed text-navy outline-none transition-colors focus:border-gold-deep"
+            />
+          </label>
+        </div>
 
         <div className="mt-6 flex gap-2">
           <Link

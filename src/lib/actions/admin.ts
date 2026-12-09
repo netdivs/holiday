@@ -77,6 +77,9 @@ export async function savePropertyAction(formData: FormData): Promise<void> {
         featured: checked(formData, "featured"),
         publishedAt: text(formData, "publishedAt") || undefined,
         amenitySlugs,
+        seoTitle: text(formData, "seoTitle") || undefined,
+        seoDescription: text(formData, "seoDescription") || undefined,
+        coverSrc: text(formData, "coverSrc") || undefined,
       },
     },
   }));
@@ -98,6 +101,8 @@ export async function saveAreaAction(formData: FormData): Promise<void> {
         shortDescription: text(formData, "shortDescription") || undefined,
         description: text(formData, "description") || undefined,
         featured: checked(formData, "featured"),
+        seoTitle: text(formData, "seoTitle") || undefined,
+        seoDescription: text(formData, "seoDescription") || undefined,
       },
     },
   }));

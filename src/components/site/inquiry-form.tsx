@@ -121,7 +121,7 @@ export function InquiryForm({
     tone === "dark" ? "text-ivory/55" : "text-navy/70",
   );
   const fieldClass = cn(
-    "h-11 w-full rounded-none border-0 border-b bg-transparent px-0 text-sm outline-none transition-colors focus-visible:ring-0",
+    "h-11 w-full rounded-none border-0 border-b bg-transparent px-0 text-base outline-none transition-colors focus-visible:ring-0 sm:text-sm",
     tone === "dark"
       ? "border-ivory/18 text-ivory placeholder:text-ivory/55 focus-visible:border-gold"
       : "border-navy/18 text-navy placeholder:text-navy/70 focus-visible:border-gold-deep",

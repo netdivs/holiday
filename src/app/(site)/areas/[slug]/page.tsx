@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
+import { JsonLd } from "@/components/seo/json-ld";
 import { AreaCard } from "@/components/site/area-card";
 import { Container } from "@/components/site/container";
 import { Markdown } from "@/components/site/markdown";
@@ -10,6 +11,7 @@ import { PropertyCard } from "@/components/site/property-card";
 import { Reveal } from "@/components/site/reveal";
 import { countLabel } from "@/lib/format";
 import { getAreaBySlug, getAreas, getPropertiesForArea } from "@/lib/content/queries";
+import { absoluteUrl } from "@/lib/site";
 
 export const instant = false;
 
@@ -46,18 +48,49 @@ export default async function AreaPage({ params }: { params: Params }) {
     .filter((entry) => entry.slug !== area.slug)
     .slice(0, 3);
 
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Areas", href: "/areas" },
+    { label: area.name },
+  ];
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        name: area.name,
+        description: area.seoDescription,
+        url: absoluteUrl(`/areas/${area.slug}`),
+        image: absoluteUrl(area.cover.src),
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: area.name,
+          addressRegion: "Dubai",
+          addressCountry: "AE",
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: breadcrumbItems.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.label,
+          item: absoluteUrl(item.href ?? `/areas/${area.slug}`),
+        })),
+      },
+    ],
+  };
+
   return (
     <>
+      <JsonLd data={structuredData} />
       <PageIntro
         eyebrow={area.kind === "collection" ? "Curated collection" : "Area guide"}
         title={area.name}
         description={area.shortDescription}
         cover={area.cover}
-        breadcrumbs={[
-          { label: "Home", href: "/" },
-          { label: "Areas", href: "/areas" },
-          { label: area.name },
-        ]}
+        breadcrumbs={breadcrumbItems}
       >
         <p className="mt-6 text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-gold">
           {countLabel(area.propertyCount, "residence")} in the collection
@@ -68,7 +101,7 @@ export default async function AreaPage({ params }: { params: Params }) {
         <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
           <Reveal>
             <p className="eyebrow">The area</p>
-            <h2 className="mt-5 font-serif text-3xl leading-tight tracking-[-0.02em] text-navy md:text-4xl">
+            <h2 className="mt-5 type-h3 font-serif text-navy">
               {area.kind === "collection" ? "A curated Qamar collection." : "Why stay here."}
             </h2>
             <div className="mt-6 border-t border-navy/12 pt-5">
@@ -100,7 +133,7 @@ export default async function AreaPage({ params }: { params: Params }) {
           <div className="flex flex-col gap-3 border-b border-navy/12 pb-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="eyebrow">The residences</p>
-              <h2 className="mt-3 font-serif text-3xl tracking-[-0.02em] text-navy md:text-4xl">
+              <h2 className="mt-3 type-h3 font-serif text-navy">
                 Stay in {area.name}.
               </h2>
             </div>
@@ -112,13 +145,33 @@ export default async function AreaPage({ params }: { params: Params }) {
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
-            {areaProperties.map((property, index) => (
-              <Reveal key={property.slug} delay={(index % 3) * 0.05}>
-                <PropertyCard property={property} priority={index < 3} />
-              </Reveal>
-            ))}
-          </div>
+          {areaProperties.length > 0 ? (
+            <div className="mt-10 grid gap-x-6 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+              {areaProperties.map((property, index) => (
+                <Reveal key={property.slug} delay={(index % 3) * 0.05}>
+                  <PropertyCard property={property} priority={index < 3} />
+                </Reveal>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-10 border border-navy/12 bg-ivory px-6 py-14 text-center">
+              <p className="eyebrow">Coming soon</p>
+              <h3 className="mx-auto mt-4 max-w-md type-h3 font-serif text-navy">
+                Residences in {area.name} are being prepared.
+              </h3>
+              <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-navy/70">
+                Tell us your dates and we will suggest the closest fit from the wider collection,
+                including homes not yet listed.
+              </p>
+              <Link
+                href="/contact"
+                className="mt-7 inline-flex min-h-11 items-center justify-center gap-2 bg-navy px-6 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-gold-deep"
+              >
+                Ask for a recommendation
+                <ArrowUpRight className="size-3.5" />
+              </Link>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -126,7 +179,7 @@ export default async function AreaPage({ params }: { params: Params }) {
         <div className="flex flex-col gap-3 border-b border-navy/12 pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="eyebrow">Keep exploring</p>
-            <h2 className="mt-3 font-serif text-3xl tracking-[-0.02em] text-navy md:text-4xl">
+            <h2 className="mt-3 type-h3 font-serif text-navy">
               Other areas.
             </h2>
           </div>

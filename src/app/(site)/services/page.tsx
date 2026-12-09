@@ -62,7 +62,7 @@ export default function ServicesPage() {
             <Reveal>
               <div className="space-y-6">
                 <p className="eyebrow">Why it stays small</p>
-                <h2 className="font-serif text-[2rem] leading-[1.1] tracking-[-0.025em] text-navy md:text-[3.4375rem]">
+                <h2 className="type-h2 font-serif text-navy">
                   A short list, kept deliberately short.
                 </h2>
                 <p className="mt-6 max-w-lg text-sm leading-relaxed text-navy/70 md:text-base">

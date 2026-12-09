@@ -129,7 +129,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
             {siteConfig.phone ? (
               <a
                 href={`tel:${siteConfig.phone.replace(/\D/g, "")}`}
-                className="inline-flex items-center gap-1.5 text-ivory/70 transition-colors hover:text-gold"
+                className="inline-flex h-8 items-center gap-1.5 text-ivory/70 transition-colors hover:text-gold"
               >
                 <Phone className="size-3 shrink-0" aria-hidden="true" />
                 {siteConfig.phone}
@@ -138,7 +138,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
             {siteConfig.email ? (
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="inline-flex items-center gap-1.5 text-ivory/70 transition-colors hover:text-gold"
+                className="inline-flex h-8 items-center gap-1.5 text-ivory/70 transition-colors hover:text-gold"
               >
                 <Mail className="size-3 shrink-0" aria-hidden="true" />
                 {siteConfig.email}
@@ -150,7 +150,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
             <span className="text-ivory/40">Enquiries answered directly</span>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-1 text-ivory/80 transition-colors hover:text-gold"
+              className="inline-flex h-8 items-center gap-1 text-ivory/80 transition-colors hover:text-gold"
             >
               Speak with us
               <ArrowUpRight className="size-3" aria-hidden="true" />
@@ -177,7 +177,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                       href={item.href}
                       aria-current={active ? "page" : undefined}
                       className={cn(
-                        "link-underline inline-flex items-center gap-1 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
+                        "link-underline inline-flex min-h-11 items-center gap-1 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
                         active ? "text-gold-deep" : "text-navy/70 hover:text-navy",
                       )}
                     >
@@ -217,7 +217,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "link-underline inline-flex items-center py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
+                    "link-underline inline-flex min-h-11 items-center py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
                     active ? "text-gold-deep" : "text-navy/70 hover:text-navy",
                   )}
                 >
@@ -234,14 +234,14 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Qamar on Instagram"
-                className="hidden size-10 items-center justify-center border border-navy/15 text-navy transition-colors hover:border-gold hover:text-gold-deep sm:inline-flex"
+                className="hidden size-11 items-center justify-center border border-navy/15 text-navy transition-colors hover:border-gold hover:text-gold-deep sm:inline-flex"
               >
                 <ExternalLink className="size-4" aria-hidden="true" />
               </a>
             ) : null}
             <Link
               href="/contact"
-              className="hidden h-10 items-center gap-2 bg-navy px-5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep sm:inline-flex"
+              className="hidden h-11 items-center gap-2 bg-navy px-5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep sm:inline-flex"
             >
               Enquire
               <ArrowUpRight className="size-3.5" aria-hidden="true" />

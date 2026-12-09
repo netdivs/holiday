@@ -6,16 +6,16 @@ import {
   FaqSection,
   FeaturedSection,
   IntroSection,
-  ProcessSection,
   ServicesSection,
   TestimonialsSection,
   WhySection,
 } from "@/components/home/sections";
 import { Container } from "@/components/site/container";
-import { getAreas, getFilterCapabilities, getProperties } from "@/lib/content/queries";
+import { getAreas, getFilterCapabilities, getProperties, getPropertyTypes } from "@/lib/content/queries";
 
 export function HomePage() {
   const areas = getAreas().map((area) => ({ name: area.name, slug: area.slug }));
+  const types = getPropertyTypes().map((type) => ({ name: type.name, slug: type.slug }));
   const capabilities = getFilterCapabilities();
   const total = getProperties().length;
 
@@ -25,7 +25,7 @@ export function HomePage() {
 
       <div className="relative z-20 -mt-14 md:-mt-20">
         <Container>
-          <FindStay areas={areas} total={total} capabilities={capabilities} />
+          <FindStay areas={areas} types={types} total={total} capabilities={capabilities} />
         </Container>
       </div>
 
@@ -34,7 +34,6 @@ export function HomePage() {
       <AreasSection />
       <WhySection />
       <ServicesSection />
-      <ProcessSection />
       <FaqSection />
       <TestimonialsSection />
       <EnquirySection />

@@ -5,7 +5,6 @@ import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/site/container";
 import { PageIntro } from "@/components/site/page-intro";
 import { Reveal, RevealGroup, TextReveal } from "@/components/site/reveal";
-import { SectionHeading } from "@/components/site/section-heading";
 import { getAreaBySlug } from "@/lib/content/queries";
 import { heroImage } from "@/lib/content/seed";
 import { siteConfig, whyQamar } from "@/lib/site";

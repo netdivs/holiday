@@ -1,5 +1,6 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { cache } from "react";
 import type { Area, Property } from "@/lib/content/types";
 
 export type PropertyOverride = Partial<
@@ -20,10 +21,16 @@ export type PropertyOverride = Partial<
     | "featured"
     | "publishedAt"
     | "amenitySlugs"
+    | "seoTitle"
+    | "seoDescription"
   >
->;
+> & {
+  coverSrc?: string;
+};
 
-export type AreaOverride = Partial<Pick<Area, "shortDescription" | "description" | "featured">>;
+export type AreaOverride = Partial<
+  Pick<Area, "shortDescription" | "description" | "featured" | "seoTitle" | "seoDescription">
+>;
 
 export type FaqEntry = { question: string; answer: string };
 
@@ -54,18 +61,20 @@ export type CmsData = {
 
 const cmsFile = path.join(process.cwd(), ".data", "cms.json");
 
-export function readCms(): CmsData {
+export const readCms = cache((): CmsData => {
   if (!existsSync(cmsFile)) return {};
   try {
     return JSON.parse(readFileSync(cmsFile, "utf8")) as CmsData;
   } catch {
     return {};
   }
-}
+});
 
 export function writeCms(data: CmsData): void {
   mkdirSync(path.dirname(cmsFile), { recursive: true });
-  writeFileSync(cmsFile, `${JSON.stringify(data, null, 2)}\n`, "utf8");
+  const tempFile = `${cmsFile}.${process.pid}.tmp`;
+  writeFileSync(tempFile, `${JSON.stringify(data, null, 2)}\n`, "utf8");
+  renameSync(tempFile, cmsFile);
 }
 
 export function updateCms(mutator: (current: CmsData) => CmsData): CmsData {

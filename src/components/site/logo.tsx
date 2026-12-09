@@ -17,7 +17,7 @@ export function Logo({
       onClick={onClick}
       aria-label={`${siteConfig.name} — home`}
       className={cn(
-        "group inline-flex items-center gap-3 transition-opacity hover:opacity-80",
+        "group inline-flex min-h-11 items-center gap-3 transition-opacity hover:opacity-80",
         tone === "light" ? "text-ivory" : "text-navy",
         className,
       )}

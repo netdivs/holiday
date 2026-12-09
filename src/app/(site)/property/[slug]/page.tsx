@@ -1,22 +1,24 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpRight, Mail, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Mail, MapPin } from "lucide-react";
 import { Container } from "@/components/site/container";
 import { InquiryForm } from "@/components/site/inquiry-form";
 import { Markdown } from "@/components/site/markdown";
 import { Breadcrumbs } from "@/components/site/page-intro";
 import { PropertyCard } from "@/components/site/property-card";
+import { PropertyGallery } from "@/components/site/property-gallery";
+import { JsonLd } from "@/components/seo/json-ld";
 import { Reveal } from "@/components/site/reveal";
 import { formatPrice, propertyFacts } from "@/lib/format";
 import {
+  getAmenities,
   getAreaBySlug,
   getProperties,
   getPropertyBySlug,
   getSimilarProperties,
 } from "@/lib/content/queries";
-import { mailtoLink, propertyWhatsappLink, siteConfig } from "@/lib/site";
+import { absoluteUrl, mailtoLink, propertyWhatsappLink, siteConfig } from "@/lib/site";
 
 // The detail page is fully static. Opting out of instant-navigation validation avoids
 // a dev-only warning for reading route params; the page itself is prerendered.
@@ -58,11 +60,69 @@ export default async function PropertyPage({ params }: { params: Params }) {
     property.cover,
     ...property.images.filter((image) => image.src !== property.cover.src),
   ];
-  const sideImages = orderedImages.slice(1, 4);
-  const remainingImages = orderedImages.slice(4);
   const collection = property.collectionSlugs.includes("burj-khalifa-properties")
     ? getAreaBySlug("burj-khalifa-properties")
     : null;
+  const propertyAmenities = getAmenities().filter((amenity) =>
+    property.amenitySlugs.includes(amenity.slug),
+  );
+
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Residences", href: "/properties" },
+    { label: property.areaName, href: `/areas/${property.areaSlug}` },
+    { label: property.title },
+  ];
+
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Accommodation",
+        name: property.title,
+        description: property.seoDescription,
+        url: absoluteUrl(`/property/${property.slug}`),
+        image: orderedImages.slice(0, 6).map((image) => absoluteUrl(image.src)),
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: property.areaName,
+          addressRegion: "Dubai",
+          addressCountry: "AE",
+        },
+        ...(property.bedrooms !== null ? { numberOfRooms: property.bedrooms } : {}),
+        ...(property.sizeSqft !== null ? { floorSize: { "@type": "QuantitativeValue", value: property.sizeSqft, unitCode: "FTK" } } : {}),
+        ...(property.nightlyPrice !== null
+          ? {
+              priceRange: `${property.currency} ${property.nightlyPrice} per night`,
+              offers: {
+                "@type": "Offer",
+                price: property.nightlyPrice,
+                priceCurrency: property.currency,
+                availability: "https://schema.org/InStock",
+              },
+            }
+          : {}),
+        ...(propertyAmenities.length > 0
+          ? {
+              amenityFeature: propertyAmenities.map((amenity) => ({
+                "@type": "LocationFeatureSpecification",
+                name: amenity.name,
+                value: true,
+              })),
+            }
+          : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: breadcrumbItems.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.label,
+          item: absoluteUrl(item.href ?? `/property/${property.slug}`),
+        })),
+      },
+    ],
+  };
 
   const detailRows = [
     { label: "Area", value: property.areaName, href: `/areas/${property.areaSlug}` },
@@ -90,50 +150,12 @@ export default async function PropertyPage({ params }: { params: Params }) {
 
   return (
     <>
+      <JsonLd data={structuredData} />
       <section className="pt-28 md:pt-32">
         <Container>
-          <Breadcrumbs
-            items={[
-              { label: "Home", href: "/" },
-              { label: "Residences", href: "/properties" },
-              { label: property.areaName, href: `/areas/${property.areaSlug}` },
-              { label: property.title },
-            ]}
-          />
+          <Breadcrumbs items={breadcrumbItems} />
 
-          <div className="mt-6 grid gap-2 lg:h-[36rem] lg:grid-cols-[1.6fr_0.72fr]">
-            <div className="relative aspect-[4/3] overflow-hidden bg-sand lg:aspect-auto">
-              <Image
-                src={property.cover.src}
-                alt={property.cover.alt}
-                fill
-                priority
-                placeholder="blur"
-                blurDataURL={property.cover.blurDataURL}
-                sizes="(min-width: 1024px) 66vw, 100vw"
-                className="object-cover"
-              />
-            </div>
-
-            <div className="grid grid-cols-2 gap-2 lg:grid-cols-1 lg:grid-rows-3">
-              {sideImages.map((image) => (
-                <div
-                  key={image.src}
-                  className="relative aspect-[4/3] overflow-hidden bg-sand last:col-span-2 last:aspect-[2/1] lg:aspect-auto lg:last:col-span-1"
-                >
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    placeholder="blur"
-                    blurDataURL={image.blurDataURL}
-                    sizes="(min-width: 1024px) 26vw, 50vw"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
+          <PropertyGallery images={orderedImages} title={property.title} />
         </Container>
       </section>
 
@@ -160,7 +182,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
               ) : null}
             </div>
 
-            <h1 className="mt-4 font-serif text-[2.5rem] leading-[1.02] tracking-[-0.025em] text-balance md:text-[4.0625rem] md:leading-[1]">
+            <h1 className="type-display mt-4 max-w-4xl font-serif text-balance">
               {property.title}
             </h1>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-navy/70 md:text-base">
@@ -173,7 +195,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
               {facts.map((fact) => (
                 <span key={fact}>{fact}</span>
               ))}
-              <span className="text-gold-deep">{formatPrice(property)}</span>
+              <span className="tabular text-gold-deep">{formatPrice(property)}</span>
             </div>
 
             <div className="mt-10">
@@ -206,7 +228,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
                   <dt className="text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-navy/70">
                     Rates
                   </dt>
-                  <dd className="text-sm text-navy/75">{formatPrice(property)}</dd>
+                  <dd className="tabular text-sm text-navy/75">{formatPrice(property)}</dd>
                 </div>
               </dl>
               <p className="mt-4 text-xs leading-relaxed text-navy/70">
@@ -216,6 +238,23 @@ export default async function PropertyPage({ params }: { params: Params }) {
                 </Link>
               </p>
             </div>
+
+            {propertyAmenities.length > 0 ? (
+              <div className="mt-12 border-t border-navy/12 pt-8">
+                <p className="eyebrow">Amenities</p>
+                <ul className="mt-6 grid gap-x-8 sm:grid-cols-2">
+                  {propertyAmenities.map((amenity) => (
+                    <li
+                      key={amenity.slug}
+                      className="flex items-center gap-2.5 border-b border-navy/10 py-3 text-sm text-navy/75"
+                    >
+                      <Check className="size-3.5 shrink-0 text-gold-deep" aria-hidden="true" />
+                      {amenity.name}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
 
             {area ? (
               <div className="mt-12 border border-navy/12 bg-paper p-6 md:p-8">
@@ -242,10 +281,10 @@ export default async function PropertyPage({ params }: { params: Params }) {
             ) : null}
           </div>
 
-          <aside className="self-start lg:sticky lg:top-28">
+          <aside className="self-start lg:sticky lg:top-36">
             <div className="border border-navy/12 bg-paper p-6">
               <p className="eyebrow">Rates</p>
-              <p className="mt-3 font-serif text-3xl tracking-[-0.02em] text-navy">
+              <p className="tabular mt-3 font-serif text-3xl tracking-[-0.02em] text-navy">
                 {formatPrice(property)}
               </p>
               <p className="mt-3 text-xs leading-relaxed text-navy/70">
@@ -286,46 +325,12 @@ export default async function PropertyPage({ params }: { params: Params }) {
         </div>
       </Container>
 
-      {remainingImages.length > 0 ? (
-        <section className="border-y border-navy/10 bg-paper py-14 md:py-20">
-          <Container>
-            <div className="flex flex-col gap-3 border-b border-navy/12 pb-6 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p className="eyebrow">The residence</p>
-                <h2 className="mt-3 font-serif text-3xl tracking-[-0.02em] text-navy md:text-4xl">
-                  In pictures.
-                </h2>
-              </div>
-              <p className="text-[0.62rem] font-medium uppercase tracking-[0.14em] text-navy/70">
-                {orderedImages.length} photographs
-              </p>
-            </div>
-
-            <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {remainingImages.map((image) => (
-                <div key={image.src} className="relative aspect-[4/3] overflow-hidden bg-sand">
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    placeholder="blur"
-                    blurDataURL={image.blurDataURL}
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          </Container>
-        </section>
-      ) : null}
-
       {similar.length > 0 ? (
         <Container className="py-14 md:py-20">
           <div className="flex flex-col gap-3 border-b border-navy/12 pb-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="eyebrow">You may also like</p>
-              <h2 className="mt-3 font-serif text-3xl tracking-[-0.02em] text-navy md:text-4xl">
+              <h2 className="mt-3 type-h3 font-serif text-navy">
                 More from the collection.
               </h2>
             </div>
@@ -347,12 +352,12 @@ export default async function PropertyPage({ params }: { params: Params }) {
         </Container>
       ) : null}
 
-      <section id="enquire" className="scroll-mt-24 bg-navy-deep py-16 text-ivory md:py-24">
+      <section id="enquire" className="scroll-mt-32 bg-navy-deep py-16 text-ivory md:py-24">
         <Container>
           <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
             <div>
               <p className="eyebrow eyebrow-light">Enquiries</p>
-              <h2 className="mt-5 font-serif text-[clamp(2.3rem,4.8vw,4.2rem)] leading-[0.96] tracking-[-0.03em] text-balance">
+              <h2 className="mt-5 font-serif type-h2 text-balance">
                 Enquire about {property.title}.
               </h2>
               <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/55">

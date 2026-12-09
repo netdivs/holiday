@@ -15,7 +15,7 @@ function asArray(value: string | string[] | undefined): string[] {
 }
 
 const fieldClass =
-  "h-11 w-full appearance-none border-0 border-b border-navy/18 bg-transparent pb-2 text-sm text-navy outline-none transition-colors focus:border-gold-deep";
+  "h-11 w-full appearance-none border-0 border-b border-navy/18 bg-transparent pb-2 text-base text-navy outline-none transition-colors focus:border-gold-deep sm:text-sm";
 const labelClass =
   "text-[0.55rem] font-semibold uppercase tracking-[0.18em] text-navy/70";
 
@@ -120,7 +120,7 @@ export function PropertyFilters({ params }: { params: Params }) {
       </div>
 
       <details className="group mt-5 border-t border-navy/10 pt-4">
-        <summary className="flex w-fit cursor-pointer list-none items-center gap-2 text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-navy/70 transition-colors hover:text-gold-deep [&::-webkit-details-marker]:hidden">
+        <summary className="flex min-h-11 w-fit cursor-pointer list-none items-center gap-2 text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-navy/70 transition-colors hover:text-gold-deep [&::-webkit-details-marker]:hidden">
           <span className="inline-block transition-transform group-open:rotate-45">+</span>
           More filters
         </summary>

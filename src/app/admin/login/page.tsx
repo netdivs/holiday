@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ArrowLeft, LockKeyhole } from "lucide-react";
 import { signInAction } from "@/lib/actions/admin";
@@ -23,13 +24,13 @@ export default async function AdminLoginPage({
   return (
     <main className="flex min-h-svh items-center justify-center bg-navy-deep px-5 py-12 text-ivory">
       <div className="w-full max-w-sm">
-        <a
+        <Link
           href="/"
           className="inline-flex items-center gap-2 text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-ivory/50 transition-colors hover:text-gold"
         >
           <ArrowLeft className="size-3.5" aria-hidden="true" />
           Back to the website
-        </a>
+        </Link>
 
         <div className="mt-8 border border-ivory/15 bg-navy/60 p-7 backdrop-blur-sm">
           <span className="inline-flex size-10 items-center justify-center rounded-full border border-gold/40 text-gold">

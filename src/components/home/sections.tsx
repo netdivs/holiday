@@ -6,7 +6,7 @@ import { Container } from "@/components/site/container";
 import { FaqAccordion } from "@/components/site/faq-accordion";
 import { InquiryForm } from "@/components/site/inquiry-form";
 import { PropertyCard } from "@/components/site/property-card";
-import { Reveal, RevealGroup } from "@/components/site/reveal";
+import { Reveal } from "@/components/site/reveal";
 import { SectionHeading } from "@/components/site/section-heading";
 import {
   getAreas,
@@ -17,7 +17,6 @@ import {
 } from "@/lib/content/queries";
 import { mailtoLink, siteConfig, whyQamar } from "@/lib/site";
 import { guestSteps, servicePillars } from "@/lib/site-content";
-import { cn } from "@/lib/utils";
 
 export function IntroSection() {
   const areas = getAreas();
@@ -28,8 +27,7 @@ export function IntroSection() {
       <Container className="py-20 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.4fr_1fr] lg:gap-20">
           <div>
-            <p className="eyebrow">The Qamar collection</p>
-            <div className="mt-8 grid max-w-xs grid-cols-2 gap-6 border-t border-navy/10 pt-6">
+            <div className="grid max-w-xs grid-cols-2 gap-6 border-t border-navy/10 pt-6">
               <div>
                 <p className="font-serif text-4xl leading-none text-navy md:text-5xl">
                   {residences}
@@ -51,7 +49,7 @@ export function IntroSection() {
 
           <div>
             <Reveal>
-              <h2 className="max-w-3xl font-serif text-[2rem] leading-[1.12] tracking-[-0.025em] text-balance text-navy md:text-[3.4375rem] md:leading-[1.1]">
+              <h2 className="max-w-3xl font-serif type-h2 text-balance text-navy">
                 A small collection of Dubai homes, chosen for their address, their light and
                 their calm.
               </h2>
@@ -92,7 +90,6 @@ export function FeaturedSection() {
     <section className="bg-ivory py-20 md:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Residences"
           title="Homes with a sense of place."
           description="A deliberately small collection. Each residence is selected for its neighbourhood and its quiet, considered interiors — then presented with direct, personal service."
           action={{ label: "View all residences", href: "/properties" }}
@@ -106,21 +103,11 @@ export function FeaturedSection() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-col gap-5 border-t border-navy/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 border-t border-navy/10 pt-6">
           <p className="max-w-xl text-xs leading-relaxed text-navy/60">
             Rates and availability are confirmed directly. Where a rate is not shown, the stay is
             priced on request.
           </p>
-          <Link
-            href="/properties"
-            className="group inline-flex items-center gap-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:text-gold-deep"
-          >
-            Browse the collection
-            <ArrowRight
-              className="size-4 transition-transform duration-300 group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </Link>
         </div>
       </Container>
     </section>
@@ -134,13 +121,12 @@ export function AreasSection() {
     <section className="border-y border-navy/10 bg-paper py-20 md:py-28">
       <Container>
         <SectionHeading
-          eyebrow="Areas"
-          title="Seven ways to stay in Dubai."
+          title={`${areas.length} ways to stay in Dubai.`}
           description="From the centre of Downtown to the quieter rhythm of Jumeirah, each address changes the shape of a stay. Start with the neighbourhood."
           action={{ label: "Explore all areas", href: "/areas" }}
         />
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-5">
           {areas.map((area, index) => (
             <Reveal key={area.slug} delay={(index % 3) * 0.05} className="h-full">
               <AreaCard area={area} priority={index < 3} />
@@ -210,12 +196,9 @@ export function WhySection() {
           </Reveal>
 
           <div className="order-1 lg:order-2">
-            <p className="eyebrow">Why Qamar</p>
-            <Reveal>
-              <h2 className="mt-4 max-w-xl font-serif text-[2rem] leading-[1.12] tracking-[-0.025em] text-balance text-navy md:text-[3.4375rem] md:leading-[1.1]">
-                Considered homes. Direct, personal service.
-              </h2>
-            </Reveal>
+            <h2 className="max-w-xl font-serif type-h2 text-balance text-navy">
+              Considered homes. Direct, personal service.
+            </h2>
             <p className="mt-6 max-w-xl text-sm leading-relaxed text-navy/65 md:text-base">
               We stay small on purpose. It lets us know every residence, answer every enquiry
               ourselves and look after the details that make a stay feel effortless.
@@ -263,7 +246,6 @@ export function ServicesSection() {
     <section className="bg-[#F4F2F1] py-20 md:py-28">
       <Container>
         <SectionHeading
-          eyebrow="What we look after"
           title="Considered service, without ceremony."
           description="A stay with Qamar is looked after end to end. These are the things we take care of, so the time you spend in Dubai is your own."
           action={{ label: "See our services", href: "/services" }}
@@ -299,7 +281,7 @@ export function ProcessSection() {
           <div>
             <p className="eyebrow">How it works</p>
             <Reveal>
-              <h2 className="mt-4 font-serif text-[2rem] leading-[1.12] tracking-[-0.025em] text-balance text-navy md:text-[3.125rem] md:leading-[1.1]">
+              <h2 className="mt-4 font-serif type-h2 text-balance text-navy">
                 From first enquiry to arrival.
               </h2>
             </Reveal>
@@ -348,12 +330,9 @@ export function FaqSection() {
       <Container>
         <div className="grid gap-10 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           <div>
-            <p className="eyebrow">Questions</p>
-            <Reveal>
-              <h2 className="mt-4 font-serif text-[2rem] leading-[1.12] tracking-[-0.025em] text-balance text-navy md:text-[3.125rem] md:leading-[1.1]">
-                Good to know before you ask.
-              </h2>
-            </Reveal>
+            <h2 className="font-serif type-h2 text-balance text-navy">
+              Good to know before you ask.
+            </h2>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-navy/65 md:text-base">
               A few of the things guests ask most often. If your question is not here, write to us
               and we will answer directly.
@@ -438,12 +417,9 @@ export function EnquirySection() {
       <Container>
         <div className="grid gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
           <div>
-            <p className="eyebrow eyebrow-light">Enquire</p>
-            <Reveal>
-              <h2 className="mt-4 max-w-lg font-serif text-[2.2rem] leading-[1.08] tracking-[-0.025em] text-balance md:text-[3.4375rem] md:leading-[1.05]">
-                Tell us about your stay.
-              </h2>
-            </Reveal>
+            <h2 className="max-w-lg font-serif type-h2 text-balance">
+              Tell us about your stay.
+            </h2>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-ivory/65 md:text-base">
               Send your dates, the number of guests and the area you have in mind. We will reply
               directly with availability, the residence details and the full rate.
