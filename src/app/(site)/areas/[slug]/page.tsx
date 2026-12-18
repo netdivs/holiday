@@ -119,7 +119,7 @@ export default async function AreaPage({ params }: { params: Params }) {
             <Markdown content={area.description} className="max-w-2xl text-[0.95rem]" />
             <Link
               href="/contact"
-              className="mt-8 inline-flex items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="mt-8 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.65rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               Ask about staying in {area.name}
               <ArrowUpRight className="size-3.5" />
@@ -139,7 +139,7 @@ export default async function AreaPage({ params }: { params: Params }) {
             </div>
             <Link
               href={`/properties?area=${area.slug}`}
-              className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
+              className="inline-flex min-h-11 items-center text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
             >
               View with filters
             </Link>
@@ -185,7 +185,7 @@ export default async function AreaPage({ params }: { params: Params }) {
           </div>
           <Link
             href="/areas"
-            className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
+            className="inline-flex min-h-11 items-center text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
           >
             All areas
           </Link>

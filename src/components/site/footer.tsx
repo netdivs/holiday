@@ -23,8 +23,8 @@ export function Footer() {
   return (
     <footer className="bg-navy-deep text-ivory">
       <Container className="pt-16 pb-8 md:pt-24">
-        <div className="grid gap-12 border-b border-ivory/12 pb-14 md:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr_1fr] lg:gap-10">
-          <div className="max-w-sm">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 border-b border-ivory/12 pb-12 md:grid-cols-2 md:gap-10 md:pb-14 lg:grid-cols-[1.35fr_0.8fr_1fr_1fr]">
+          <div className="col-span-2 max-w-sm lg:col-span-1">
             <Logo tone="light" />
             <p className="mt-7 text-sm leading-relaxed text-ivory/55">
               {siteConfig.description}
@@ -49,7 +49,7 @@ export function Footer() {
                 href={siteConfig.instagram}
                 target="_blank"
                 rel="noreferrer"
-                className="mt-6 inline-flex size-9 items-center justify-center rounded-full border border-ivory/20 text-ivory/60 transition-colors hover:border-gold hover:text-gold"
+                className="mt-6 inline-flex size-11 items-center justify-center rounded-full border border-ivory/20 text-ivory/60 transition-colors hover:border-gold hover:text-gold"
                 aria-label="Qamar on Instagram"
               >
                 <ExternalLink className="size-3.5" aria-hidden="true" />
@@ -113,7 +113,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="col-span-2 lg:col-span-1">
             <p className="eyebrow eyebrow-light">Contact</p>
             <ul className="mt-5 space-y-4 text-sm">
               {siteConfig.phone ? (
@@ -178,14 +178,14 @@ export function Footer() {
             Rates and availability are confirmed directly. No online booking or payment is taken
             on this website.
           </p>
-          <div className="flex gap-6">
-            <Link href="/privacy" className="inline-block py-1 transition-colors hover:text-gold">
+          <div className="flex gap-4 sm:gap-6">
+            <Link href="/privacy" className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 transition-colors hover:text-gold">
               Privacy
             </Link>
-            <Link href="/terms" className="inline-block py-1 transition-colors hover:text-gold">
+            <Link href="/terms" className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 transition-colors hover:text-gold">
               Terms
             </Link>
-            <Link href="/contact" className="inline-block py-1 transition-colors hover:text-gold">
+            <Link href="/contact" className="inline-flex min-h-11 min-w-11 items-center justify-center px-1 transition-colors hover:text-gold">
               Contact
             </Link>
           </div>

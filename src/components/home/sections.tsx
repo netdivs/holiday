@@ -68,7 +68,7 @@ export function IntroSection() {
             </div>
             <Link
               href="/about"
-              className="group mt-9 inline-flex items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="group mt-9 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               Our approach
               <ArrowUpRight
@@ -95,12 +95,21 @@ export function FeaturedSection() {
           action={{ label: "View all residences", href: "/properties" }}
         />
 
-        <div className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="no-scrollbar -mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-12 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
           {featured.map((property, index) => (
-            <Reveal key={property.slug} delay={(index % 3) * 0.05}>
+            <Reveal
+              key={property.slug}
+              delay={(index % 3) * 0.05}
+              className="w-[82vw] max-w-[22rem] shrink-0 snap-start sm:w-auto sm:max-w-none"
+            >
               <PropertyCard property={property} priority={index < 3} />
             </Reveal>
           ))}
+        </div>
+
+        <div className="mt-3 flex items-center justify-between text-[0.55rem] font-semibold uppercase tracking-[0.16em] text-navy/45 sm:hidden">
+          <span>{featured.length} residences</span>
+          <span>Swipe to explore →</span>
         </div>
 
         <div className="mt-14 border-t border-navy/10 pt-6">
@@ -126,16 +135,20 @@ export function AreasSection() {
           action={{ label: "Explore all areas", href: "/areas" }}
         />
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-5">
+        <div className="no-scrollbar -mx-4 mt-10 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3 xl:grid-cols-4 lg:gap-5">
           {areas.map((area, index) => (
-            <Reveal key={area.slug} delay={(index % 3) * 0.05} className="h-full">
+            <Reveal
+              key={area.slug}
+              delay={(index % 3) * 0.05}
+              className="h-full w-[72vw] max-w-[19rem] shrink-0 snap-start sm:w-auto sm:max-w-none"
+            >
               <AreaCard area={area} priority={index < 3} />
             </Reveal>
           ))}
 
           <Link
             href="/areas"
-            className="group flex min-h-[16rem] flex-col justify-between border border-navy/12 bg-ivory p-6 transition-colors hover:border-gold-deep lg:min-h-full"
+            className="group flex min-h-[16rem] w-[72vw] max-w-[19rem] shrink-0 snap-start flex-col justify-between border border-navy/12 bg-ivory p-6 transition-colors hover:border-gold-deep sm:w-auto sm:max-w-none lg:min-h-full"
           >
             <p className="eyebrow">The map</p>
             <div>
@@ -154,6 +167,11 @@ export function AreasSection() {
               </span>
             </div>
           </Link>
+        </div>
+
+        <div className="mt-3 flex items-center justify-between text-[0.55rem] font-semibold uppercase tracking-[0.16em] text-navy/45 sm:hidden">
+          <span>{areas.length} areas and collections</span>
+          <span>Swipe to explore →</span>
         </div>
       </Container>
     </section>
@@ -226,7 +244,7 @@ export function WhySection() {
 
             <Link
               href="/about"
-              className="group mt-9 inline-flex items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="group mt-9 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               About Qamar
               <ArrowUpRight
@@ -339,7 +357,7 @@ export function FaqSection() {
             </p>
             <Link
               href="/faq"
-              className="group mt-8 inline-flex items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="group mt-8 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               All questions
               <ArrowUpRight
@@ -432,7 +450,7 @@ export function EnquirySection() {
                 </p>
                 <a
                   href={mailtoLink("Enquiry — Qamar Holiday Homes")}
-                  className="mt-1 inline-block text-base text-ivory transition-colors hover:text-gold"
+                  className="mt-1 inline-flex min-h-11 items-center text-base text-ivory transition-colors hover:text-gold"
                 >
                   {siteConfig.email}
                 </a>
@@ -444,7 +462,7 @@ export function EnquirySection() {
                   </p>
                   <a
                     href={`tel:${siteConfig.phone.replace(/\D/g, "")}`}
-                    className="mt-1 inline-block text-base text-ivory transition-colors hover:text-gold"
+                    className="mt-1 inline-flex min-h-11 items-center text-base text-ivory transition-colors hover:text-gold"
                   >
                     {siteConfig.phone}
                   </a>

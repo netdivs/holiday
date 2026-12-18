@@ -54,7 +54,7 @@ export default function FaqPage() {
             </p>
             <Link
               href="/contact"
-              className="mt-8 inline-flex items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="mt-8 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               Ask us directly
               <ArrowUpRight className="size-3.5" />

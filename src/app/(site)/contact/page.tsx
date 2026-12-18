@@ -45,7 +45,7 @@ export default function ContactPage() {
                 </p>
                 <a
                   href={mailtoLink("Enquiry — Qamar Holiday Homes")}
-                  className="mt-2 flex items-center gap-2 text-sm text-navy/70 transition-colors hover:text-gold-deep"
+                  className="mt-2 flex min-h-11 items-center gap-2 text-sm text-navy/70 transition-colors hover:text-gold-deep"
                 >
                   <Mail className="size-4 text-gold-deep/70" />
                   {siteConfig.email}
@@ -61,7 +61,7 @@ export default function ContactPage() {
                     href={whatsapp}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-2 flex items-center gap-2 text-sm text-navy/70 transition-colors hover:text-gold-deep"
+                    className="mt-2 flex min-h-11 items-center gap-2 text-sm text-navy/70 transition-colors hover:text-gold-deep"
                   >
                     <MessageCircle className="size-4 text-gold-deep/70" />
                     Message Qamar
@@ -92,7 +92,7 @@ export default function ContactPage() {
 
             <Link
               href="/faq"
-              className="mt-8 inline-flex items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+              className="mt-8 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
             >
               Read the FAQs
               <ArrowUpRight className="size-3.5" />

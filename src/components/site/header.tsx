@@ -31,10 +31,19 @@ const primaryNav = [
 export function Header({ areas }: { areas: AreaLink[] }) {
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const openerRef = useRef<HTMLElement | null>(null);
   const restoreFocusRef = useRef(true);
   const menuOpen = openPath === pathname;
+  const overlay = pathname === "/" && !scrolled && !menuOpen;
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
@@ -119,7 +128,12 @@ export function Header({ areas }: { areas: AreaLink[] }) {
   return (
     <>
       {/* Utility strip */}
-      <div className="fixed inset-x-0 top-0 z-[60] hidden h-8 bg-navy text-ivory md:block">
+      <div
+        className={cn(
+          "fixed inset-x-0 top-0 z-[60] hidden h-8 border-b text-ivory transition-colors duration-500 md:block",
+          overlay ? "border-ivory/15 bg-transparent" : "border-transparent bg-navy",
+        )}
+      >
         <div className="container-editorial flex h-full items-center justify-between gap-6 text-[0.6rem] uppercase tracking-[0.16em]">
           <div className="flex items-center gap-5 lg:gap-7">
             <span className="inline-flex items-center gap-1.5 text-ivory/50">
@@ -160,10 +174,15 @@ export function Header({ areas }: { areas: AreaLink[] }) {
       </div>
 
       <header
-        className="fixed inset-x-0 top-0 z-40 h-20 border-b border-navy/10 bg-ivory/95 backdrop-blur-md md:top-8 md:h-[5.5rem]"
+        className={cn(
+          "fixed inset-x-0 top-0 z-40 h-20 border-b transition-colors duration-500 md:top-8 md:h-[5.5rem]",
+          overlay
+            ? "border-ivory/12 bg-transparent"
+            : "border-navy/10 bg-ivory/95 backdrop-blur-md",
+        )}
       >
         <div className="container-editorial flex h-full items-center justify-between gap-6">
-          <Logo tone="dark" onClick={() => setMenuOpen(false)} />
+          <Logo tone={overlay ? "light" : "dark"} onClick={() => setMenuOpen(false)} />
 
           <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex xl:gap-9">
             {primaryNav.map((item) => {
@@ -178,7 +197,13 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                       aria-current={active ? "page" : undefined}
                       className={cn(
                         "link-underline inline-flex min-h-11 items-center gap-1 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
-                        active ? "text-gold-deep" : "text-navy/70 hover:text-navy",
+                        active
+                          ? overlay
+                            ? "text-gold"
+                            : "text-gold-deep"
+                          : overlay
+                            ? "text-ivory/75 hover:text-ivory"
+                            : "text-navy/70 hover:text-navy",
                       )}
                     >
                       {item.label}
@@ -218,7 +243,13 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                   aria-current={active ? "page" : undefined}
                   className={cn(
                     "link-underline inline-flex min-h-11 items-center py-2 text-[0.68rem] font-semibold uppercase tracking-[0.2em] transition-colors",
-                    active ? "text-gold-deep" : "text-navy/70 hover:text-navy",
+                    active
+                      ? overlay
+                        ? "text-gold"
+                        : "text-gold-deep"
+                      : overlay
+                        ? "text-ivory/75 hover:text-ivory"
+                        : "text-navy/70 hover:text-navy",
                   )}
                 >
                   {item.label}
@@ -234,14 +265,24 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Qamar on Instagram"
-                className="hidden size-11 items-center justify-center border border-navy/15 text-navy transition-colors hover:border-gold hover:text-gold-deep sm:inline-flex"
+                className={cn(
+                  "hidden size-11 items-center justify-center border transition-colors sm:inline-flex",
+                  overlay
+                    ? "border-ivory/25 text-ivory hover:border-gold hover:text-gold"
+                    : "border-navy/15 text-navy hover:border-gold hover:text-gold-deep",
+                )}
               >
                 <ExternalLink className="size-4" aria-hidden="true" />
               </a>
             ) : null}
             <Link
               href="/contact"
-              className="hidden h-11 items-center gap-2 bg-navy px-5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep sm:inline-flex"
+              className={cn(
+                "hidden h-11 items-center gap-2 px-5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] transition-colors sm:inline-flex",
+                overlay
+                  ? "bg-gold text-navy-deep hover:bg-ivory hover:text-navy"
+                  : "bg-navy text-ivory hover:bg-gold-deep hover:text-navy-deep",
+              )}
             >
               Enquire
               <ArrowUpRight className="size-3.5" aria-hidden="true" />
@@ -253,7 +294,12 @@ export function Header({ areas }: { areas: AreaLink[] }) {
               aria-expanded={menuOpen}
               aria-controls="mobile-menu"
               onClick={() => setMenuOpen(!menuOpen)}
-              className="inline-flex size-10 items-center justify-center border border-navy/20 text-navy transition-colors hover:bg-navy hover:text-ivory lg:hidden"
+              className={cn(
+                "inline-flex size-11 items-center justify-center border transition-colors lg:hidden",
+                overlay
+                  ? "border-ivory/30 text-ivory hover:border-gold hover:text-gold"
+                  : "border-navy/20 text-navy hover:bg-navy hover:text-ivory",
+              )}
             >
               {menuOpen ? <X className="size-5" /> : <Menu className="size-5" />}
             </button>
@@ -283,7 +329,7 @@ export function Header({ areas }: { areas: AreaLink[] }) {
                   type="button"
                   aria-label="Close menu"
                   onClick={() => setMenuOpen(false)}
-                  className="inline-flex size-10 items-center justify-center border border-ivory/25 text-ivory transition-colors hover:border-gold hover:text-gold"
+                  className="inline-flex size-11 items-center justify-center border border-ivory/25 text-ivory transition-colors hover:border-gold hover:text-gold"
                 >
                   <X className="size-5" />
                 </button>

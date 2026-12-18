@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, CircleDashed } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, CircleDashed, Upload } from "lucide-react";
 import { getAreas, getFaqItems, getProperties, getTestimonials } from "@/lib/content/queries";
 
 export default function AdminDashboard() {
@@ -34,13 +34,22 @@ export default function AdminDashboard() {
             Changes save to the content store immediately and revalidate the public website.
           </p>
         </div>
-        <Link
-          href="/admin/properties"
-          className="inline-flex h-10 shrink-0 items-center gap-2 bg-navy px-4 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep"
-        >
-          Manage residences
-          <ArrowUpRight className="size-3.5" aria-hidden="true" />
-        </Link>
+        <div className="flex shrink-0 flex-wrap items-center gap-2">
+          <Link
+            href="/admin/properties"
+            className="inline-flex h-10 shrink-0 items-center gap-2 border border-navy/15 px-4 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:border-navy hover:text-navy"
+          >
+            Manage residences
+            <ArrowUpRight className="size-3.5" aria-hidden="true" />
+          </Link>
+          <Link
+            href="/admin/properties/new"
+            className="inline-flex h-10 shrink-0 items-center gap-2 bg-navy px-4 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep"
+          >
+            <Upload className="size-3.5" aria-hidden="true" />
+            Upload residence
+          </Link>
+        </div>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -131,6 +140,7 @@ export default function AdminDashboard() {
           <h2 className="mt-2 font-serif text-2xl text-navy">Where to edit</h2>
           <ul className="mt-5 divide-y divide-navy/8 text-sm">
             {[
+              { label: "Upload a new residence", href: "/admin/properties/new" },
               { label: "Homepage headline and hero image", href: "/admin/content" },
               { label: "Residence rates and facts", href: "/admin/properties" },
               { label: "Area descriptions", href: "/admin/areas" },

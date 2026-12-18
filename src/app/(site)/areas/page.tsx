@@ -27,7 +27,7 @@ export default function AreasPage() {
       />
 
       <Container className="py-14 md:py-20">
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 min-[380px]:grid-cols-2 sm:gap-4 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {areas.map((area, index) => (
             <Reveal key={area.slug} delay={(index % 3) * 0.05} className="h-full">
               <AreaCard area={area} priority={index < 3} />

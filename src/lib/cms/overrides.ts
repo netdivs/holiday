@@ -53,6 +53,7 @@ export type HeroOverride = {
 
 export type CmsData = {
   properties?: Record<string, PropertyOverride>;
+  uploadedProperties?: Property[];
   areas?: Record<string, AreaOverride>;
   faqs?: FaqEntry[];
   testimonials?: Testimonial[];

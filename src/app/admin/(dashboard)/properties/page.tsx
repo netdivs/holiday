@@ -1,8 +1,15 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
-import { getProperties } from "@/lib/content/queries";
+import { ArrowUpRight, Check, Upload } from "lucide-react";
+import { getProperties, isUploadedProperty } from "@/lib/content/queries";
 
-export default function AdminPropertiesPage() {
+export const instant = false;
+
+export default async function AdminPropertiesPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ deleted?: string }>;
+}) {
+  const { deleted } = await searchParams;
   const properties = getProperties();
 
   return (
@@ -18,10 +25,29 @@ export default function AdminPropertiesPage() {
             rather than showing invented details.
           </p>
         </div>
-        <p className="text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-navy/45">
-          {properties.length} residences
-        </p>
+        <div className="flex shrink-0 flex-col items-start gap-3 sm:items-end">
+          <Link
+            href="/admin/properties/new"
+            className="inline-flex h-10 items-center justify-center gap-2 bg-navy px-4 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-ivory transition-colors hover:bg-gold-deep hover:text-navy-deep"
+          >
+            <Upload className="size-3.5" aria-hidden="true" />
+            Upload residence
+          </Link>
+          <p className="text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-navy/45">
+            {properties.length} residences
+          </p>
+        </div>
       </div>
+
+      {deleted ? (
+        <p
+          role="status"
+          className="mt-5 inline-flex items-center gap-2 border border-emerald-600/25 bg-emerald-50 px-3 py-2 text-xs text-emerald-800"
+        >
+          <Check className="size-3.5" aria-hidden="true" />
+          Residence deleted. The website has been revalidated.
+        </p>
+      ) : null}
 
       <div className="mt-6 overflow-x-auto border border-navy/10 bg-ivory">
         <table className="w-full min-w-[52rem] text-left text-sm">
@@ -49,7 +75,14 @@ export default function AdminPropertiesPage() {
                   >
                     {property.title}
                   </Link>
-                  <p className="mt-0.5 text-[0.68rem] text-navy/45">{property.slug}</p>
+                  <p className="mt-0.5 flex flex-wrap items-center gap-2 text-[0.68rem] text-navy/45">
+                    {property.slug}
+                    {isUploadedProperty(property.slug) ? (
+                      <span className="border border-gold-deep/30 bg-gold/10 px-1.5 py-0.5 text-[0.5rem] font-semibold uppercase tracking-[0.12em] text-gold-deep">
+                        Uploaded
+                      </span>
+                    ) : null}
+                  </p>
                 </td>
                 <td className="px-4 py-3 text-navy/55">{property.areaName}</td>
                 <td className="px-4 py-3 text-navy/55">{property.bedrooms ?? "—"}</td>

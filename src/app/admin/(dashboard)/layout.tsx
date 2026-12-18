@@ -10,6 +10,7 @@ import {
   LogOut,
   MapPin,
   MessageSquareQuote,
+  Upload,
 } from "lucide-react";
 import { signOutAction } from "@/lib/actions/admin";
 import { isAdmin } from "@/lib/cms/auth";
@@ -24,6 +25,7 @@ export const instant = false;
 const nav = [
   { label: "Dashboard", href: "/admin", icon: LayoutDashboard },
   { label: "Residences", href: "/admin/properties", icon: Building2 },
+  { label: "Upload", href: "/admin/properties/new", icon: Upload },
   { label: "Areas", href: "/admin/areas", icon: MapPin },
   { label: "Homepage", href: "/admin/content", icon: FileText },
   { label: "FAQs", href: "/admin/faqs", icon: HelpCircle },

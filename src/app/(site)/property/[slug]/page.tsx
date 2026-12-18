@@ -272,7 +272,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
                 </div>
                 <Link
                   href={`/areas/${area.slug}`}
-                  className="mt-5 inline-flex items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+                  className="mt-5 inline-flex min-h-11 items-center gap-2 border-b border-navy/25 pb-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
                 >
                   Explore {area.name}
                   <ArrowRight className="size-3.5" />
@@ -303,7 +303,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
               <div className="mt-5 space-y-3 border-t border-navy/10 pt-5 text-xs">
                 <a
                   href={mailtoLink(`Enquiry — ${property.title}`)}
-                  className="flex items-center gap-2 text-navy/70 transition-colors hover:text-gold-deep"
+                  className="flex min-h-11 items-center gap-2 text-navy/70 transition-colors hover:text-gold-deep"
                 >
                   <Mail className="size-3.5" />
                   {siteConfig.email}
@@ -313,7 +313,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
                     href={whatsapp}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 text-navy/70 transition-colors hover:text-gold-deep"
+                    className="flex min-h-11 items-center gap-2 text-navy/70 transition-colors hover:text-gold-deep"
                   >
                     <ArrowUpRight className="size-3.5" />
                     Enquire on WhatsApp
@@ -336,7 +336,7 @@ export default async function PropertyPage({ params }: { params: Params }) {
             </div>
             <Link
               href="/properties"
-              className="text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
+              className="inline-flex min-h-11 items-center text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:text-gold-deep"
             >
               All residences
             </Link>

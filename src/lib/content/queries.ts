@@ -7,7 +7,8 @@ export const PAGE_SIZE = 9;
 function mergedProperties(): Property[] {
   const cms = readCms();
   const overrides = cms.properties ?? {};
-  return seedProperties.map((property) => {
+  const uploaded = cms.uploadedProperties ?? [];
+  return [...uploaded, ...seedProperties].map((property) => {
     const override = overrides[property.slug];
     if (!override) return property;
     const { coverSrc, ...fields } = override;
@@ -41,6 +42,10 @@ function mergedPropertyTypes(properties: Property[]): PropertyType[] {
 
 export function getProperties(): Property[] {
   return mergedProperties();
+}
+
+export function isUploadedProperty(slug: string): boolean {
+  return (readCms().uploadedProperties ?? []).some((property) => property.slug === slug);
 }
 
 export function getAreas(): Area[] {

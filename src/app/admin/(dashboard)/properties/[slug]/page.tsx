@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, Check, ExternalLink } from "lucide-react";
+import { DeletePropertyButton } from "@/components/admin/delete-property-button";
 import { savePropertyAction } from "@/lib/actions/admin";
 import { readCms } from "@/lib/cms/overrides";
-import { getAmenities, getPropertyBySlug } from "@/lib/content/queries";
+import { getAmenities, getPropertyBySlug, isUploadedProperty } from "@/lib/content/queries";
 
 export const metadata: Metadata = {
   title: "Edit residence",
@@ -25,14 +26,15 @@ export default async function AdminPropertyPage({
   searchParams,
 }: {
   params: Promise<{ slug: string }>;
-  searchParams: Promise<{ saved?: string }>;
+  searchParams: Promise<{ saved?: string; created?: string }>;
 }) {
   const { slug } = await params;
-  const { saved } = await searchParams;
+  const { saved, created } = await searchParams;
   const property = getPropertyBySlug(slug);
   if (!property) notFound();
   const amenities = getAmenities();
   const override = readCms().properties?.[slug];
+  const uploaded = isUploadedProperty(slug);
 
   return (
     <div>
@@ -51,15 +53,30 @@ export default async function AdminPropertyPage({
             {property.areaName} · {property.images.length} photographs · {property.slug}
           </p>
         </div>
-        <Link
-          href={`/property/${property.slug}`}
-          target="_blank"
-          className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-navy/15 px-3 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:border-navy hover:text-navy"
-        >
-          View public page
-          <ExternalLink className="size-3" aria-hidden="true" />
-        </Link>
+        <div className="flex shrink-0 flex-wrap items-center gap-2">
+          {uploaded ? (
+            <DeletePropertyButton slug={property.slug} title={property.title} />
+          ) : null}
+          <Link
+            href={`/property/${property.slug}`}
+            target="_blank"
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-navy/15 px-3 text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-navy/70 transition-colors hover:border-navy hover:text-navy"
+          >
+            View public page
+            <ExternalLink className="size-3" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
+
+      {created ? (
+        <p
+          role="status"
+          className="mt-5 inline-flex items-center gap-2 border border-emerald-600/25 bg-emerald-50 px-3 py-2 text-xs text-emerald-800"
+        >
+          <Check className="size-3.5" aria-hidden="true" />
+          Residence published. It is now live on the website.
+        </p>
+      ) : null}
 
       {saved ? (
         <p
