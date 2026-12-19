@@ -85,24 +85,50 @@ export function IntroSection() {
 
 export function FeaturedSection() {
   const featured = getFeaturedProperties(6);
+  const total = getProperties().length;
 
   return (
-    <section className="bg-ivory py-20 md:py-28">
+    <section className="bg-ivory py-20 md:py-28" aria-labelledby="collection-title">
       <Container>
-        <SectionHeading
-          title="Homes with a sense of place."
-          description="A deliberately small collection. Each residence is selected for its neighbourhood and its quiet, considered interiors — then presented with direct, personal service."
-          action={{ label: "View all residences", href: "/properties" }}
-        />
+        <div className="grid gap-9 border-t border-navy/10 pt-9 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-16">
+          <h2
+            id="collection-title"
+            className="type-h2 font-serif text-balance text-navy"
+          >
+            Homes with a sense of place.
+          </h2>
 
-        <div className="no-scrollbar -mx-4 mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-12 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
+          <div className="flex flex-col items-start gap-6 lg:items-end">
+            <p className="max-w-md text-sm leading-relaxed text-pretty text-navy/65 md:text-base">
+              Each residence is selected for its address and its quiet, considered interiors.
+              Every stay is handled directly, from first enquiry to check-out.
+            </p>
+            <Link
+              href="/properties"
+              className="group inline-flex min-h-11 items-center gap-2 border-b border-navy/20 pb-2 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy transition-colors hover:border-gold-deep hover:text-gold-deep"
+            >
+              View all {total} residences
+              <ArrowUpRight
+                className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </Link>
+          </div>
+        </div>
+
+        <div className="no-scrollbar -mx-4 mt-11 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-10 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
           {featured.map((property, index) => (
             <Reveal
               key={property.slug}
               delay={(index % 3) * 0.05}
               className="w-[82vw] max-w-[22rem] shrink-0 snap-start sm:w-auto sm:max-w-none"
             >
-              <PropertyCard property={property} priority={index < 3} />
+              <PropertyCard
+                property={property}
+                priority={index < 3}
+                aspect="landscape"
+                sizes="(min-width: 1280px) 30vw, (min-width: 768px) 45vw, 100vw"
+              />
             </Reveal>
           ))}
         </div>
@@ -112,10 +138,13 @@ export function FeaturedSection() {
           <span>Swipe to explore →</span>
         </div>
 
-        <div className="mt-14 border-t border-navy/10 pt-6">
+        <div className="mt-14 flex flex-col gap-4 border-t border-navy/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-xl text-xs leading-relaxed text-navy/60">
             Rates and availability are confirmed directly. Where a rate is not shown, the stay is
             priced on request.
+          </p>
+          <p className="tabular text-[0.58rem] font-semibold uppercase tracking-[0.16em] text-navy/45">
+            {String(featured.length).padStart(2, "0")} selected stays
           </p>
         </div>
       </Container>
@@ -417,7 +446,7 @@ export function EnquirySection() {
   const properties = getProperties();
 
   return (
-    <section id="enquire" className="relative isolate overflow-hidden bg-navy-deep py-20 text-ivory md:py-28">
+    <section id="enquire" className="relative isolate scroll-mt-32 overflow-hidden bg-navy-deep py-20 text-ivory md:py-28">
       <div className="absolute inset-0 -z-10 opacity-[0.14]">
         <Image
           src={

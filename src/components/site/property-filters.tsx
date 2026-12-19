@@ -56,9 +56,10 @@ export function PropertyFilters({ params }: { params: Params }) {
 
   return (
     <form
+      id="property-search"
       action="/properties"
       method="get"
-      className="border-y border-navy/12 py-5"
+      className="scroll-mt-28 border-y border-navy/12 py-5"
     >
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end">
         <div className="flex items-center gap-2 text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-navy/70 lg:mr-4 lg:pb-2.5">
@@ -202,14 +203,14 @@ export function PropertyFilters({ params }: { params: Params }) {
                 {amenities.map((amenity) => (
                   <label
                     key={amenity.slug}
-                    className="inline-flex items-center gap-2 text-xs text-navy/70"
+                    className="inline-flex min-h-11 items-center gap-2 text-xs text-navy/70"
                   >
                     <input
                       type="checkbox"
                       name="amenity"
                       value={amenity.slug}
                       defaultChecked={selectedAmenities.includes(amenity.slug)}
-                      className="size-3.5 accent-[#9d7d4a]"
+                      className="size-4 accent-[#9d7d4a]"
                     />
                     {amenity.name}
                   </label>

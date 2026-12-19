@@ -49,7 +49,7 @@ export function HomeHero() {
         aria-hidden="true"
       />
 
-      <Container className="relative z-10 flex min-h-[100svh] flex-col justify-between pb-28 pt-32 md:pb-32 md:pt-40 lg:pt-44">
+      <Container className="relative z-10 flex min-h-[92svh] flex-col justify-between pb-28 pt-28 md:min-h-[100svh] md:pb-32 md:pt-40 lg:pt-44">
         <div className="max-w-[35rem]">
           <p
             className="hero-enter flex items-center gap-3 text-[0.62rem] font-semibold uppercase tracking-[0.22em] text-gold"
@@ -61,7 +61,7 @@ export function HomeHero() {
 
           <h1
             id="hero-title"
-            className="hero-enter mt-7 font-serif text-[clamp(2.8rem,7vw,5.6rem)] leading-[0.95] tracking-[-0.03em] text-balance text-ivory"
+            className="hero-enter mt-7 font-serif text-[clamp(2.4rem,9vw,3.5rem)] leading-[0.98] tracking-[-0.03em] text-balance text-ivory md:text-[clamp(3rem,6vw,5.6rem)] md:leading-[0.95]"
             style={{ animationDelay: "0.13s" }}
           >
             {hero.title}
@@ -101,17 +101,17 @@ export function HomeHero() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col gap-7 border-t border-ivory/15 pt-6 md:flex-row md:items-end md:justify-between">
+        <div className="mt-12 flex flex-col gap-6 border-t border-ivory/15 pt-6 md:mt-16 md:flex-row md:items-end md:justify-between md:gap-7">
           <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
             <p className="flex items-baseline gap-2.5">
-              <span className="font-serif text-3xl leading-none text-ivory">{residences}</span>
+              <span className="tabular font-serif text-3xl leading-none text-ivory">{residences}</span>
               <span className="text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-ivory/50">
                 Residences
               </span>
             </p>
             <span className="hidden h-5 w-px bg-ivory/20 sm:block" aria-hidden="true" />
             <p className="flex items-baseline gap-2.5">
-              <span className="font-serif text-3xl leading-none text-ivory">{areas.length}</span>
+              <span className="tabular font-serif text-3xl leading-none text-ivory">{areas.length}</span>
               <span className="text-[0.58rem] font-semibold uppercase tracking-[0.18em] text-ivory/50">
                 Dubai addresses
               </span>
@@ -130,26 +130,49 @@ export function HomeHero() {
           </div>
 
           {heroProperty ? (
-            <Link
-              href={`/property/${heroProperty.slug}`}
-              className="group hidden w-full max-w-[19rem] items-center justify-between gap-4 border border-ivory/20 bg-navy-deep/40 px-5 py-4 backdrop-blur-md transition-colors hover:border-gold/60 md:flex"
-            >
-              <span className="min-w-0">
-                <span className="block text-[0.54rem] font-semibold uppercase tracking-[0.18em] text-gold">
-                  From the collection
+            <>
+              <Link
+                href={`/property/${heroProperty.slug}`}
+                className="group flex min-h-11 w-full items-center gap-3 border-b border-ivory/15 pb-2 md:hidden"
+              >
+                <span className="text-[0.54rem] font-semibold uppercase tracking-[0.18em] text-gold">
+                  Featured
                 </span>
-                <span className="mt-1.5 block truncate font-serif text-xl leading-tight text-ivory">
+                <span className="min-w-0 flex-1 truncate font-serif text-lg text-ivory">
                   {heroProperty.title}
                 </span>
-                <span className="mt-1 block text-[0.58rem] font-medium uppercase tracking-[0.16em] text-ivory/55">
-                  {heroProperty.areaName}
+                <ArrowUpRight className="size-4 shrink-0 text-gold" aria-hidden="true" />
+              </Link>
+              <Link
+                href={`/property/${heroProperty.slug}`}
+                className="group hidden w-full max-w-[21rem] items-center gap-4 border border-ivory/20 bg-navy-deep/40 p-3 backdrop-blur-md transition-colors hover:border-gold/60 md:flex"
+              >
+                <span className="relative block size-16 shrink-0 overflow-hidden border border-ivory/15">
+                  <Image
+                    src={heroProperty.cover.src}
+                    alt=""
+                    fill
+                    sizes="64px"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
                 </span>
-              </span>
-              <ArrowUpRight
-                className="size-4 shrink-0 text-ivory/60 transition-all duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold"
-                aria-hidden="true"
-              />
-            </Link>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[0.54rem] font-semibold uppercase tracking-[0.18em] text-gold">
+                    From the collection
+                  </span>
+                  <span className="mt-1.5 block truncate font-serif text-xl leading-tight text-ivory">
+                    {heroProperty.title}
+                  </span>
+                  <span className="mt-1 block text-[0.58rem] font-medium uppercase tracking-[0.16em] text-ivory/55">
+                    {heroProperty.areaName}
+                  </span>
+                </span>
+                <ArrowUpRight
+                  className="size-4 shrink-0 text-ivory/60 transition-all duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold"
+                  aria-hidden="true"
+                />
+              </Link>
+            </>
           ) : null}
         </div>
       </Container>

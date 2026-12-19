@@ -171,6 +171,7 @@ export function InquiryForm({
             id="inquiry-email"
             type="email"
             autoComplete="email"
+            spellCheck={false}
             placeholder="you@example.com"
             className={cn(fieldClass, "mt-2")}
             aria-invalid={Boolean(errors.email)}
@@ -262,7 +263,7 @@ export function InquiryForm({
         {isSubmitting ? (
           <>
             <Loader2 className="size-4 animate-spin" />
-            Sending
+            Sending…
           </>
         ) : (
           <>

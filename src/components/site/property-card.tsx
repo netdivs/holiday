@@ -48,10 +48,10 @@ export function PropertyCard({
             placeholder="blur"
             blurDataURL={property.cover.blurDataURL}
             sizes={sizes}
-            className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.04]"
+            className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:scale-[1.04] group-focus-visible:scale-[1.04]"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-navy/55 via-navy/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90"
+            className="absolute inset-0 bg-gradient-to-t from-navy/55 via-navy/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-90 group-focus-visible:opacity-90"
             aria-hidden="true"
           />
         </div>
@@ -64,16 +64,16 @@ export function PropertyCard({
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col pt-5 transition-transform duration-500 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:-translate-y-1">
+      <div className="flex flex-1 flex-col pt-5 transition-transform duration-500 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:-translate-y-1 group-focus-visible:-translate-y-1">
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
             <p className="eyebrow">{collection}</p>
-            <h3 className="mt-2 line-clamp-2 font-serif text-[1.55rem] leading-tight tracking-[-0.01em] text-navy transition-colors group-hover:text-gold-deep">
+            <h3 className="mt-2 line-clamp-2 font-serif text-[1.55rem] leading-tight tracking-[-0.01em] text-navy transition-colors group-hover:text-gold-deep group-focus-visible:text-gold-deep">
               {property.title}
             </h3>
           </div>
           <ArrowUpRight
-            className="mt-1 size-4 shrink-0 text-navy/70 transition-all duration-500 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold-deep"
+            className="mt-1 size-4 shrink-0 text-navy/70 transition-all duration-500 ease-[cubic-bezier(0.22,0.61,0.36,1)] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold-deep group-focus-visible:-translate-y-0.5 group-focus-visible:translate-x-0.5 group-focus-visible:text-gold-deep"
             aria-hidden="true"
           />
         </div>

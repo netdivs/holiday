@@ -25,6 +25,7 @@ export function PropertyImageUploader({
   const [dragging, setDragging] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const itemsRef = useRef<SelectedImage[]>([]);
+  const idRef = useRef(0);
   const maxMb = Math.round(maxImageBytes / (1024 * 1024));
 
   useEffect(() => {
@@ -77,7 +78,7 @@ export function PropertyImageUploader({
       );
       if (duplicate) continue;
       next.push({
-        id: `${Date.now()}-${Math.random().toString(36).slice(2, 9)}`,
+        id: `image-${idRef.current++}`,
         file,
         previewUrl: URL.createObjectURL(file),
       });

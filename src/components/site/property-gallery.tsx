@@ -204,7 +204,7 @@ export function PropertyGallery({
 
       {open ? (
         <div
-          className="fixed inset-0 z-[100] flex flex-col bg-navy-deep/95 p-3 text-ivory backdrop-blur-sm md:p-6"
+          className="fixed inset-0 z-[100] flex flex-col overscroll-contain bg-navy-deep/95 p-3 text-ivory backdrop-blur-sm md:p-6"
           role="dialog"
           aria-modal="true"
           aria-label={`${title} photograph gallery`}
