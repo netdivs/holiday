@@ -43,8 +43,7 @@ export default async function AdminNewPropertyPage({
   const areas = getAreas();
   const collections = areas.filter((area) => area.kind === "collection");
   const propertyTypes = getPropertyTypes();
-  const amenities = getAmenities();
-  const today = new Date().toISOString().slice(0, 10);
+  const amenityList = getAmenities();
   const errorMessage = error
     ? (errorMessages[error] ?? "Something went wrong. Please try again.")
     : null;
@@ -135,12 +134,10 @@ export default async function AdminNewPropertyPage({
             </label>
             <label className="block">
               <span className={labelClass}>Published date</span>
-              <input
-                name="publishedAt"
-                type="date"
-                defaultValue={today}
-                className={inputClass}
-              />
+              <input name="publishedAt" type="date" className={inputClass} />
+              <span className="mt-1.5 block text-[0.68rem] leading-relaxed text-navy/45">
+                Defaults to today if left blank.
+              </span>
             </label>
             <label className="block sm:col-span-2">
               <span className={labelClass}>Address slug</span>
@@ -296,7 +293,7 @@ export default async function AdminNewPropertyPage({
             Selected amenities enable the amenity filter and appear on the residence page.
           </p>
           <div className="mt-5 grid gap-x-5 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
-            {amenities.map((amenity) => (
+            {amenityList.map((amenity) => (
               <label
                 key={amenity.slug}
                 className="inline-flex items-center gap-2.5 text-sm text-navy/70"
