@@ -9,8 +9,8 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://qamarholidayhomes.com",
   copyrightYear: 2026,
   email: "hello@qamarholidayhomes.com",
-  phone: "+971 4 427 8193",
-  whatsappNumber: "",
+  phone: "+971 52 113 8491",
+  whatsappNumber: "+971521138491",
   instagram: "https://www.instagram.com/qamarholidayhomes/",
   address: "1904-27, Floor 19, Tecom Damac Executive Heights, Dubai, United Arab Emirates",
   nav: [
